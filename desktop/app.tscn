@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://rqnwp0kmgrsy"]
+
+[ext_resource type="Script" uid="uid://cavyylwpd85f8" path="res://desktop/app.gd" id="1_1vvx7"]
+
+[sub_resource type="Gradient" id="Gradient_q5jhw"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.6926803, 0.9172165, 0.5504648, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_q5jhw"]
+gradient = SubResource("Gradient_q5jhw")
+width = 32
+height = 32
+
+[node name="App" type="TextureRect" unique_id=639721898]
+offset_right = 32.0
+offset_bottom = 32.0
+texture = SubResource("GradientTexture2D_q5jhw")
+script = ExtResource("1_1vvx7")
+
+[connection signal="focus_exited" from="." to="." method="_on_focus_exited"]
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

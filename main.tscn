@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bpxf08nkx10vq"]
+
+[ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Control" unique_id=1215184300]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FakeWindow" parent="." unique_id=287289825 instance=ExtResource("1_ig7tw")]
+layout_mode = 1

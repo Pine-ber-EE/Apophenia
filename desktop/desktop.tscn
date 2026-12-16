@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cmb72safguxlg"]
+
+[ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="1_cg3fv"]
+
+[node name="Desktop" type="Control" unique_id=902319377]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=2136441203]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.97, 0.97, 0.97, 1)
+
+[node name="App" parent="." unique_id=639721898 node_paths=PackedStringArray("window_parent") instance=ExtResource("1_cg3fv")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 19.0
+offset_right = 52.0
+offset_bottom = 51.0
+app_window = "uid://d1ghw78ekpohw"
+window_parent = NodePath("..")
