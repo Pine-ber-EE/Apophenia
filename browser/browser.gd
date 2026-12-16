@@ -15,6 +15,8 @@ var last_mouse_pos = Vector2.ZERO
 var dragging = false
 
 var resizing = false
+var resizing_top_left = false
+var resizing_bottom_right = false
 var resizing_dir = Vector2.ZERO
 
 
@@ -64,6 +66,8 @@ func _on_border_gui_input(event: InputEvent) -> void:
 	
 	if event.is_action_released("interact"):
 		resizing = false
+		resizing_top_left = false
+		resizing_bottom_right = false
 		last_mouse_pos = Vector2.ZERO
 		return
 	
@@ -74,14 +78,27 @@ func _on_border_gui_input(event: InputEvent) -> void:
 	if not resizing:
 		var local_mouse_pos = get_local_mouse_position()
 		
+		# Top left
+		if abs(local_mouse_pos.x) <= WINDOW_BOUND.x:
+			resizing = true
+			resizing_top_left = true
+			resizing_dir = Vector2(-1, 0)
+		elif abs(local_mouse_pos.y) <= WINDOW_BOUND.y:
+			resizing = true
+			resizing_top_left = true
+			resizing_dir = Vector2(0, -1)
+		
+		# Bottom right
 		if abs(size.x - local_mouse_pos.x) <= WINDOW_BOUND.x:
 			resizing = true
+			resizing_bottom_right = true
 			resizing_dir = Vector2(1, 0)
 		elif abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
 			resizing = true
+			resizing_bottom_right = true
 			resizing_dir = Vector2(0, 1)
-		else:
-			resizing = false
+		
+		if not resizing:
 			return
 	
 	# Handle drag inputs
@@ -90,17 +107,19 @@ func _on_border_gui_input(event: InputEvent) -> void:
 		last_mouse_pos = cur_mouse_pos
 		return
 	
-	last_mouse_pos = cur_mouse_pos
-	
 	
 	# Clamp in one direction
 	var delta_mouse = (cur_mouse_pos - last_mouse_pos) * resizing_dir
+	last_mouse_pos = cur_mouse_pos
 	print(delta_mouse)
 	
-	# Clamp to edges
-	var top_left_max = size + position
-	var bottom_right_max = viewport.size - position
-	
+	# Clamp to edges and reposition as needed
 	var target_size = size + delta_mouse
-	target_size = target_size.clamp(min_window_size, bottom_right_max)
+	
+	if resizing_top_left:
+		target_size = target_size.clamp(min_window_size, size + position)
+		position -= (target_size - size)
+	elif resizing_bottom_right:
+		target_size = target_size.clamp(min_window_size, viewport.size - position)
+	
 	size = target_size
