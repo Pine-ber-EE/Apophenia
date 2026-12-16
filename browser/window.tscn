@@ -112,3 +112,5 @@ vertical_alignment = 1
 
 [connection signal="gui_input" from="Border" to="." method="_on_border_gui_input"]
 [connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
+[connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="Bar/FullScreen" to="." method="_on_full_screen_pressed"]
