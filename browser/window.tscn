@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d1ghw78ekpohw"]
 
-[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/browser.gd" id="1_cns6c"]
+[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/window.gd" id="1_cns6c"]
 
 [sub_resource type="Gradient" id="Gradient_uq5g2"]
 offsets = PackedFloat32Array(1)
