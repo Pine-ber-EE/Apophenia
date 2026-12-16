@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cmb72safguxlg"]
 
 [ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="1_cg3fv"]
+[ext_resource type="Script" uid="uid://5iv8h6hgagl7" path="res://desktop/window_stack.gd" id="2_87qqj"]
 
 [node name="Desktop" type="Control" unique_id=902319377]
 layout_mode = 3
@@ -26,4 +27,14 @@ offset_top = 19.0
 offset_right = 52.0
 offset_bottom = 51.0
 app_window = "uid://d1ghw78ekpohw"
-window_parent = NodePath("..")
+window_parent = NodePath("../WindowStack")
+
+[node name="WindowStack" type="Control" parent="." unique_id=1828297299]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_87qqj")
