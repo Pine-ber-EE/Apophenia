@@ -4,12 +4,18 @@ extends Control
 ## Size of the window when not in full screen
 @export var window_size: Vector2 = Vector2(960, 540)
 
+## Minimum size of the window
+@export var min_window_size: Vector2 = Vector2(200, 200)
+
 # Additional bounds to prevent the window from going off the screen
 const WINDOW_BOUND = Vector2(5, 5)
 
 
 var last_mouse_pos = Vector2.ZERO
 var dragging = false
+
+var resizing = false
+var resizing_dir = Vector2.ZERO
 
 
 # Move the window on drag
@@ -46,3 +52,55 @@ func _on_bar_gui_input(event: InputEvent) -> void:
 	
 	last_mouse_pos = get_global_mouse_position()
 	print(last_mouse_pos)
+
+
+# Handle window resizing from the edges
+func _on_border_gui_input(event: InputEvent) -> void:
+	var viewport: Rect2 = get_viewport_rect()
+	
+	# Skip full-screen
+	if size == viewport.size:
+		return
+	
+	if event.is_action_released("interact"):
+		resizing = false
+		last_mouse_pos = Vector2.ZERO
+		return
+	
+	if not resizing and not event.is_action("interact"):
+		return
+	
+	# Only handle resizing if it's near the edge of the window
+	if not resizing:
+		var local_mouse_pos = get_local_mouse_position()
+		
+		if abs(size.x - local_mouse_pos.x) <= WINDOW_BOUND.x:
+			resizing = true
+			resizing_dir = Vector2(1, 0)
+		elif abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
+			resizing = true
+			resizing_dir = Vector2(0, 1)
+		else:
+			resizing = false
+			return
+	
+	# Handle drag inputs
+	var cur_mouse_pos = get_global_mouse_position()
+	if last_mouse_pos == Vector2.ZERO:
+		last_mouse_pos = cur_mouse_pos
+		return
+	
+	last_mouse_pos = cur_mouse_pos
+	
+	
+	# Clamp in one direction
+	var delta_mouse = (cur_mouse_pos - last_mouse_pos) * resizing_dir
+	print(delta_mouse)
+	
+	# Clamp to edges
+	var top_left_max = size + position
+	var bottom_right_max = viewport.size - position
+	
+	var target_size = size + delta_mouse
+	target_size = target_size.clamp(min_window_size, bottom_right_max)
+	size = target_size
