@@ -51,7 +51,7 @@ func _on_bar_gui_input(event: InputEvent) -> void:
 		last_mouse_pos = cur_mouse_pos
 		
 		var target_pos = position + delta_mouse
-		target_pos = target_pos.clamp(Vector2.ZERO + WINDOW_BOUND, viewport.position + viewport.size - WINDOW_BOUND)
+		target_pos = target_pos.clamp(Vector2(-size.x, 0) + WINDOW_BOUND, viewport.position + viewport.size - WINDOW_BOUND)
 		position = target_pos
 	
 	
@@ -121,9 +121,18 @@ func _on_border_gui_input(event: InputEvent) -> void:
 	
 	if resizing_top_left:
 		target_size = target_size.clamp(min_window_size, size + position)
+		
+		# Prevent the window from being resized off of the screen
+		if position.x - (target_size - size).x > viewport.size.x - WINDOW_BOUND.x:
+			target_size.x = (position.x + size.x) - (viewport.size.x - WINDOW_BOUND.x)
+		
 		position -= (target_size - size)
 	elif resizing_bottom_right:
 		target_size = target_size.clamp(min_window_size, viewport.size - position)
+		
+		# Prevent the window from being resized off of the screen
+		if position.x + target_size.x < WINDOW_BOUND.x:
+			target_size.x = -position.x + WINDOW_BOUND.x
 	
 	size = target_size
 
