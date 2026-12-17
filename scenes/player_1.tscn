@@ -1,13 +1,25 @@
 [gd_scene format=3 uid="uid://duxuvfxmjr2tc"]
 
+[ext_resource type="Texture2D" uid="uid://cl2kr7sou7gx4" path="res://assets/player1/player1wall.png" id="1_gneq0"]
 [ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
+[ext_resource type="Texture2D" uid="uid://duo3s67nset7k" path="res://assets/player1/player1computer.png" id="3_f7tsm"]
 
 [node name="player_1" type="Node2D" unique_id=385550687]
+
+[node name="background" type="Sprite2D" parent="." unique_id=2034758784]
+position = Vector2(3, -18)
+scale = Vector2(1.1267436, 1.1409667)
+texture = ExtResource("1_gneq0")
 
 [node name="table" type="Sprite2D" parent="." unique_id=1644927147]
 position = Vector2(11.999999, -38.624977)
 scale = Vector2(1.1652516, 1.1907364)
 texture = ExtResource("1_rfmnd")
+
+[node name="computer" type="Sprite2D" parent="." unique_id=229261191]
+position = Vector2(24.93089, 28.875004)
+scale = Vector2(1.0244867, 1.046893)
+texture = ExtResource("3_f7tsm")
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
 zoom = Vector2(0.7, 0.7)

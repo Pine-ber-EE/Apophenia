@@ -34,7 +34,7 @@ offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
-color = Color(0, 0, 0, 1)
+color = Color(0.23921569, 0.06666667, 0.2509804, 1)
 
 [node name="PlaceholderBG" type="ColorRect" parent="." unique_id=1103652001]
 z_index = 1
