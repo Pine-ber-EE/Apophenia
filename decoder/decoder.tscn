@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cs2rgwldjwyf6"]
+
+[ext_resource type="Script" uid="uid://y8ughvhmsf7o" path="res://decoder/decoder.gd" id="1_kw2ir"]
+
+[node name="Decoder" type="Node" unique_id=1040232624]
+script = ExtResource("1_kw2ir")
