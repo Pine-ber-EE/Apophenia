@@ -28,19 +28,19 @@ static func _vigenere_loop(encrypted: String, key: String, key_multiplier: int) 
 	var key_i = 0
 	for i in range(len(encrypted)):
 		# Decrypt, ignoring unknown characters
-		var char = encrypted[i]
-		if char.to_lower() not in vigenere_table:
+		var enc_char = encrypted[i]
+		if enc_char.to_lower() not in vigenere_table:
 			decoded += char
 			continue
 		
-		var char_pos = vigenere_table[char.to_lower()]
+		var char_pos = vigenere_table[enc_char.to_lower()]
 		var key_pos = vigenere_table[key[key_i].to_lower()]
 		
 		var new_pos = (char_pos + key_multiplier*key_pos) % len(VIGENERE_ALPHABET)
 		var res_char = VIGENERE_ALPHABET[new_pos]
 		
 		# Fix uppercase results
-		if char == char.to_upper():
+		if enc_char == enc_char.to_upper():
 			res_char = res_char.to_upper()
 		
 		decoded += res_char
