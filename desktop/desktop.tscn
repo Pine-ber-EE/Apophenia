@@ -20,6 +20,17 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.97, 0.97, 0.97, 1)
 
+[node name="Wallpaper" type="TextureRect" parent="." unique_id=2114555132]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
 [node name="App" parent="." unique_id=639721898 node_paths=PackedStringArray("window_parent") instance=ExtResource("1_cg3fv")]
 layout_mode = 0
 offset_left = 20.0
