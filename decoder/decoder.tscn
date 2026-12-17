@@ -1,6 +1,216 @@
-[gd_scene format=3 uid="uid://cs2rgwldjwyf6"]
+[gd_scene format=3 uid="uid://i1kvpmi7uxwt"]
 
-[ext_resource type="Script" uid="uid://y8ughvhmsf7o" path="res://decoder/decoder.gd" id="1_kw2ir"]
+[ext_resource type="Script" uid="uid://dra6bibf5ssiw" path="res://decoder/decoder_window.gd" id="1_kw2ir"]
 
-[node name="Decoder" type="Node" unique_id=1040232624]
+[sub_resource type="Gradient" id="Gradient_uq5g2"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(1, 0.3, 0.3, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8vqkf"]
+gradient = SubResource("Gradient_uq5g2")
+width = 25
+height = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tfrh7"]
+border_width_left = 4
+border_width_right = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kw2ir"]
+bg_color = Color(1, 1, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dtgyp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Decoder" type="Control" unique_id=287289825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_kw2ir")
+
+[node name="Border" type="ColorRect" parent="." unique_id=1814526547]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0, 0, 0, 1)
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=1103652001]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.98, 0.98, 0.98, 1)
+
+[node name="Bar" type="ColorRect" parent="." unique_id=922300062]
+z_index = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 32.0
+grow_horizontal = 2
+mouse_filter = 1
+color = Color(0.35000002, 0.5666668, 1, 1)
+
+[node name="Close" type="TextureButton" parent="Bar" unique_id=83217856]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -27.0
+offset_top = 3.0
+offset_right = -3.0
+offset_bottom = 27.0
+grow_horizontal = 0
+texture_normal = SubResource("GradientTexture2D_8vqkf")
+
+[node name="Label" type="Label" parent="Bar/Close" unique_id=1009931431]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullScreen" type="TextureButton" parent="Bar" unique_id=1918540111]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -60.0
+offset_top = 3.0
+offset_right = -35.0
+offset_bottom = 28.0
+grow_horizontal = 0
+texture_normal = SubResource("GradientTexture2D_8vqkf")
+
+[node name="Label" type="Label" parent="Bar/FullScreen" unique_id=841967282]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "[]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="Bar" unique_id=1747689448]
+layout_mode = 1
+offset_left = 5.0
+offset_right = 70.0
+offset_bottom = 32.0
+text = "Decoder"
+vertical_alignment = 1
+
+[node name="Content" type="Control" parent="." unique_id=40357574]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Divider" type="HSplitContainer" parent="Content" unique_id=1228046706]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 4.0
+offset_right = -16.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/split_bar_background = SubResource("StyleBoxFlat_tfrh7")
+
+[node name="Input" type="Control" parent="Content/Divider" unique_id=309585762]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="Content/Divider/Input" unique_id=1043301548]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 8.0
+offset_right = -16.0
+offset_bottom = 31.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Encrypted Text"
+
+[node name="Entry" type="TextEdit" parent="Content/Divider/Input" unique_id=2110837224]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 37.0
+offset_right = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
+placeholder_text = "Encrypted"
+
+[node name="Output" type="Control" parent="Content/Divider" unique_id=966819871]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="Content/Divider/Output" unique_id=844159138]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 8.0
+offset_bottom = 31.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Decrypted Text"
+
+[node name="Entry" type="TextEdit" parent="Content/Divider/Output" unique_id=902404399]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.25, 0.25, 0.25, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_dtgyp")
+placeholder_text = "Decrypted"
+editable = false
+
+[connection signal="gui_input" from="Border" to="." method="_on_border_gui_input"]
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
+[connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="Bar/FullScreen" to="." method="_on_full_screen_pressed"]
+[connection signal="text_changed" from="Content/Divider/Input/Entry" to="." method="_on_input_text_changed"]
