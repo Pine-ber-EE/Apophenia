@@ -2,8 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://cl2kr7sou7gx4" path="res://assets/player1/player1wall.png" id="1_gneq0"]
 [ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
-[ext_resource type="Texture2D" uid="uid://duo3s67nset7k" path="res://assets/player1/player1computer.png" id="3_f7tsm"]
 [ext_resource type="Texture2D" uid="uid://b6c1a710lci6c" path="res://assets/player1/player1decor.png" id="3_vod78"]
+[ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="5_jkihx"]
+[ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="6_qgfdq"]
+[ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_cyakk"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
+load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7m5b5"]
+size = Vector2(986.6599, 558.229)
 
 [node name="player_1" type="Node2D" unique_id=385550687]
 
@@ -23,9 +31,44 @@ scale = Vector2(1.0101287, 1.032221)
 texture = ExtResource("3_vod78")
 
 [node name="computer" type="Sprite2D" parent="." unique_id=229261191]
-position = Vector2(2.9308891, 28.875004)
+position = Vector2(1.9308891, 28.875004)
 scale = Vector2(1.0244867, 1.046893)
-texture = ExtResource("3_f7tsm")
+texture = SubResource("CompressedTexture2D_f2c3w")
+
+[node name="click" type="Area2D" parent="computer" unique_id=316169443]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="computer/click" unique_id=1830272661]
+position = Vector2(-34.6453, -24.398127)
+shape = SubResource("RectangleShape2D_7m5b5")
+
+[node name="screen" type="SubViewportContainer" parent="computer" unique_id=1807699446]
+show_behind_parent = true
+offset_left = -526.9988
+offset_top = -307.45743
+offset_right = 688.4441
+offset_bottom = 377.02634
+scale = Vector2(0.84, 0.84)
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="computer/screen" unique_id=1096703762]
+handle_input_locally = false
+size = Vector2i(1215, 684)
+render_target_update_mode = 4
+
+[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("5_jkihx")]
+
+[node name="Wallpaper" parent="computer/screen/SubViewport/Desktop" index="1" unique_id=2114555132]
+self_modulate = Color(0.48177606, 0.70713127, 0.8485847, 0.59607846)
+texture = ExtResource("6_qgfdq")
+
+[node name="App" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
+texture = ExtResource("7_cyakk")
+
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=1174621360]
+offset_right = -7.691162
+offset_bottom = -11.943298
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
 zoom = Vector2(0.7, 0.7)
+
+[editable path="computer/screen/SubViewport/Desktop"]
