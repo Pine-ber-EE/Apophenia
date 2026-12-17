@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cl2kr7sou7gx4" path="res://assets/player1/player1wall.png" id="1_gneq0"]
 [ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
 [ext_resource type="Texture2D" uid="uid://duo3s67nset7k" path="res://assets/player1/player1computer.png" id="3_f7tsm"]
+[ext_resource type="Texture2D" uid="uid://b6c1a710lci6c" path="res://assets/player1/player1decor.png" id="3_vod78"]
 
 [node name="player_1" type="Node2D" unique_id=385550687]
 
@@ -16,8 +17,13 @@ position = Vector2(11.999999, -38.624977)
 scale = Vector2(1.1652516, 1.1907364)
 texture = ExtResource("1_rfmnd")
 
+[node name="decor" type="Sprite2D" parent="." unique_id=1072937962]
+position = Vector2(-1.34006, 2.5000038)
+scale = Vector2(1.0101287, 1.032221)
+texture = ExtResource("3_vod78")
+
 [node name="computer" type="Sprite2D" parent="." unique_id=229261191]
-position = Vector2(24.93089, 28.875004)
+position = Vector2(2.9308891, 28.875004)
 scale = Vector2(1.0244867, 1.046893)
 texture = ExtResource("3_f7tsm")
 

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Apophenia"
-run/main_scene="uid://b8umwgspjc4ca"
+run/main_scene="uid://duxuvfxmjr2tc"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
