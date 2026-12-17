@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://cxqofdhlbxakr"]
 
 [ext_resource type="Script" uid="uid://5iv8h6hgagl7" path="res://desktop/window_stack.gd" id="1_ov7e4"]
+[ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="2_qs0dl"]
 
 [sub_resource type="Gradient" id="Gradient_ov7e4"]
 interpolation_mode = 1
 offsets = PackedFloat32Array(1)
-colors = PackedColorArray(0.6926803, 0.9172165, 0.5504648, 1)
+colors = PackedColorArray(0.9162323, 0.7905707, 0.9330739, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_w81ou"]
 gradient = SubResource("Gradient_ov7e4")
@@ -42,7 +43,7 @@ anchor_bottom = 1.0
 offset_top = -32.0
 grow_horizontal = 2
 grow_vertical = 0
-color = Color(0.35000002, 0.5666668, 1, 1)
+color = Color(0.21154562, 0.36665267, 0.6389404, 1)
 
 [node name="MenuButton" type="TextureButton" parent="Bar" unique_id=691664983]
 layout_mode = 1
@@ -62,6 +63,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_qs0dl")
+theme_override_font_sizes/font_size = 20
 text = "Menu"
 horizontal_alignment = 1
 vertical_alignment = 1
