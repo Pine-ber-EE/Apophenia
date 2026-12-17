@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://duxuvfxmjr2tc"]
+
+[ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
+
+[node name="player_1" type="Node2D" unique_id=385550687]
+
+[node name="table" type="Sprite2D" parent="." unique_id=1644927147]
+position = Vector2(11.999999, -38.624977)
+scale = Vector2(1.1652516, 1.1907364)
+texture = ExtResource("1_rfmnd")
+
+[node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
+zoom = Vector2(0.7, 0.7)

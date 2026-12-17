@@ -46,16 +46,16 @@ shape = SubResource("RectangleShape2D_3x45h")
 
 [node name="screen" type="SubViewportContainer" parent="computer" unique_id=235968402]
 show_behind_parent = true
-offset_left = -526.0
+offset_left = -529.9272
 offset_top = -308.3922
-offset_right = 640.0
+offset_right = 645.4234
 offset_bottom = 355.5985
 scale = Vector2(0.84, 0.84)
 stretch = true
 
 [node name="SubViewport" type="SubViewport" parent="computer/screen" unique_id=129551868]
 handle_input_locally = false
-size = Vector2i(1166, 663)
+size = Vector2i(1175, 663)
 render_target_update_mode = 4
 
 [node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("8_ne6jw")]
