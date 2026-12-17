@@ -29,6 +29,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kw2ir")
+min_window_size = Vector2(300, 300)
 
 [node name="Border" type="ColorRect" parent="." unique_id=1814526547]
 z_index = 1
@@ -165,6 +166,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 offset_top = 37.0
 offset_right = -16.0
+offset_bottom = -154.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
@@ -175,6 +177,38 @@ theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
 theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 placeholder_text = "Encrypted"
+
+[node name="KeyLabel" type="Label" parent="Content/Divider/Input" unique_id=523493075]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.9710001
+anchor_bottom = 1.0
+offset_top = -140.0
+offset_right = 0.065979004
+offset_bottom = -117.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Key"
+
+[node name="KeyEntry" type="TextEdit" parent="Content/Divider/Input" unique_id=586631474]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.9710001
+anchor_bottom = 1.0
+offset_top = -115.0
+offset_right = 0.065979004
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
+placeholder_text = "Decryption Key"
 
 [node name="Output" type="Control" parent="Content/Divider" unique_id=966819871]
 layout_mode = 2
@@ -214,3 +248,4 @@ editable = false
 [connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]
 [connection signal="pressed" from="Bar/FullScreen" to="." method="_on_full_screen_pressed"]
 [connection signal="text_changed" from="Content/Divider/Input/Entry" to="." method="_on_input_text_changed"]
+[connection signal="text_changed" from="Content/Divider/Input/KeyEntry" to="." method="_on_input_text_changed"]

@@ -7,6 +7,10 @@ static var vigenere_table = {}
 
 
 func _ready() -> void:
+	init_vigenere_table()
+
+
+static func init_vigenere_table() -> void:
 	for i in range(len(VIGENERE_ALPHABET)):
 		vigenere_table[VIGENERE_ALPHABET[i]] = i
 
@@ -30,11 +34,19 @@ static func _vigenere_loop(encrypted: String, key: String, key_multiplier: int) 
 		# Decrypt, ignoring unknown characters
 		var enc_char = encrypted[i]
 		if enc_char.to_lower() not in vigenere_table:
-			decoded += char
+			decoded += enc_char
 			continue
 		
+		var key_char = key[key_i]
+		if key_char.to_lower() not in vigenere_table:
+			decoded += enc_char
+			key_i += 1
+			key_i %= len(key)
+			continue
+			
+		
 		var char_pos = vigenere_table[enc_char.to_lower()]
-		var key_pos = vigenere_table[key[key_i].to_lower()]
+		var key_pos = vigenere_table[key_char.to_lower()]
 		
 		var new_pos = (char_pos + key_multiplier*key_pos) % len(VIGENERE_ALPHABET)
 		var res_char = VIGENERE_ALPHABET[new_pos]
