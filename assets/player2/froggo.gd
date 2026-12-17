@@ -1,0 +1,27 @@
+extends Sprite2D
+
+func _process(delta: float) -> void:
+	
+	#number of sec to convert to time
+	var sec = fmod(Time.get_unix_time_from_system(),43200)
+	#number of hours (not int)
+	var hour = sec/3600
+	#number of minutes (not int as well)
+	var minute = fmod(sec, 3600)/60.0
+	
+	#convert to PST for lore reasons
+	hour = hour - 8
+	
+	#cuz there is no 0 hour in time and also if the above messed something up
+	if int(hour) <= 0:
+		hour = hour + 12
+	
+	var hourText
+	if hour < 10:
+		hourText = "0"+str(int(hour))
+		
+	var minText
+	if minute < 10:
+		minText = "0"+str(int(minute))
+	
+	$time.text = hourText+":"+minText

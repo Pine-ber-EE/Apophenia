@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Apophenia"
-run/main_scene="uid://bpxf08nkx10vq"
+run/main_scene="uid://b8umwgspjc4ca"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
@@ -23,6 +23,7 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+
 [input]
 
 interact={

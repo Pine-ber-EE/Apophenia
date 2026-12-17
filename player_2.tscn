@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b8umwgspjc4ca"]
+
+[ext_resource type="Texture2D" uid="uid://cb43lkiekuc1v" path="res://assets/player2/player2wall.png" id="1_x3sgo"]
+[ext_resource type="Texture2D" uid="uid://dbqcfpyvq0tnm" path="res://assets/player2/player2table.png" id="2_ryqyf"]
+[ext_resource type="Texture2D" uid="uid://b4h3yk3p84akp" path="res://assets/player2/player2comp.png" id="3_1hlws"]
+[ext_resource type="Texture2D" uid="uid://chphk5abu2kuj" path="res://assets/player2/player2froggo.png" id="4_0jhxp"]
+[ext_resource type="Script" uid="uid://dve2s0gi5kghr" path="res://assets/player2/froggo.gd" id="5_1hlws"]
+[ext_resource type="FontFile" uid="uid://d2p5ey3ongnyj" path="res://assets/DsDigib.ttf" id="6_1hlws"]
+
+[node name="player2" type="Node2D" unique_id=591508276]
+
+[node name="background" type="Sprite2D" parent="." unique_id=1518697599]
+position = Vector2(3, -18)
+scale = Vector2(1.1267436, 1.1409667)
+texture = ExtResource("1_x3sgo")
+
+[node name="table" type="Sprite2D" parent="." unique_id=2002478908]
+position = Vector2(11.999999, -38.624977)
+scale = Vector2(1.1652516, 1.1907364)
+texture = ExtResource("2_ryqyf")
+
+[node name="computer" type="Sprite2D" parent="." unique_id=485873636]
+position = Vector2(36, 23)
+scale = Vector2(1.024669, 1.0246692)
+texture = ExtResource("3_1hlws")
+
+[node name="froggo" type="Sprite2D" parent="." unique_id=414764027]
+position = Vector2(-689, 131)
+texture = ExtResource("4_0jhxp")
+script = ExtResource("5_1hlws")
+
+[node name="time" type="Label" parent="froggo" unique_id=1509040059]
+offset_left = -55.0
+offset_top = 34.0
+offset_right = 52.0
+offset_bottom = 94.0
+rotation = -0.034906585
+theme_override_colors/font_color = Color(0.21568628, 0.21568628, 0.21568628, 1)
+theme_override_fonts/font = ExtResource("6_1hlws")
+theme_override_font_sizes/font_size = 40
+text = "time"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=876145658]
+zoom = Vector2(0.7, 0.7)
