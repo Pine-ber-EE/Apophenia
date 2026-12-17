@@ -29,7 +29,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kw2ir")
-min_window_size = Vector2(300, 300)
+min_window_size = Vector2(300, 350)
 
 [node name="Border" type="ColorRect" parent="." unique_id=1814526547]
 z_index = 1
@@ -131,24 +131,46 @@ offset_top = 32.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="OptionLabel" type="Label" parent="Content" unique_id=917857142]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 23.0
+offset_right = 196.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Decode Option:"
+
+[node name="Option" type="OptionButton" parent="Content" unique_id=2025125435]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 19.0
+offset_right = 250.0
+offset_bottom = 50.0
+selected = 0
+item_count = 2
+popup/item_0/text = "Decrypt"
+popup/item_0/id = 0
+popup/item_1/text = "Dehash"
+popup/item_1/id = 1
+
 [node name="Divider" type="HSplitContainer" parent="Content" unique_id=1228046706]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 16.0
-offset_top = 4.0
+offset_top = 60.0
 offset_right = -16.0
 offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/split_bar_background = SubResource("StyleBoxFlat_tfrh7")
 
-[node name="Input" type="Control" parent="Content/Divider" unique_id=309585762]
+[node name="InputDecrypt" type="Control" parent="Content/Divider" unique_id=309585762]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="Content/Divider/Input" unique_id=1043301548]
+[node name="Label" type="Label" parent="Content/Divider/InputDecrypt" unique_id=1043301548]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -159,7 +181,7 @@ grow_horizontal = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Encrypted Text"
 
-[node name="Entry" type="TextEdit" parent="Content/Divider/Input" unique_id=2110837224]
+[node name="Entry" type="TextEdit" parent="Content/Divider/InputDecrypt" unique_id=2110837224]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -178,7 +200,7 @@ theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.2
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 placeholder_text = "Encrypted"
 
-[node name="KeyLabel" type="Label" parent="Content/Divider/Input" unique_id=523493075]
+[node name="KeyLabel" type="Label" parent="Content/Divider/InputDecrypt" unique_id=523493075]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 1.0
@@ -190,7 +212,7 @@ offset_bottom = -117.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Key"
 
-[node name="KeyEntry" type="TextEdit" parent="Content/Divider/Input" unique_id=586631474]
+[node name="KeyEntry" type="TextEdit" parent="Content/Divider/InputDecrypt" unique_id=586631474]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 1.0
@@ -209,6 +231,40 @@ theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
 theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 placeholder_text = "Decryption Key"
+
+[node name="InputHash" type="Control" parent="Content/Divider" unique_id=1328226459]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="Content/Divider/InputHash" unique_id=1166463920]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 8.0
+offset_right = -16.0
+offset_bottom = 31.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Hashed Text"
+
+[node name="Entry" type="TextEdit" parent="Content/Divider/InputHash" unique_id=1516673007]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 37.0
+offset_right = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
+placeholder_text = "Hashed"
 
 [node name="Output" type="Control" parent="Content/Divider" unique_id=966819871]
 layout_mode = 2
@@ -247,5 +303,7 @@ editable = false
 [connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
 [connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]
 [connection signal="pressed" from="Bar/FullScreen" to="." method="_on_full_screen_pressed"]
-[connection signal="text_changed" from="Content/Divider/Input/Entry" to="." method="_on_input_text_changed"]
-[connection signal="text_changed" from="Content/Divider/Input/KeyEntry" to="." method="_on_input_text_changed"]
+[connection signal="item_selected" from="Content/Option" to="." method="_on_option_item_selected"]
+[connection signal="text_changed" from="Content/Divider/InputDecrypt/Entry" to="." method="_on_input_decrypt_text_changed"]
+[connection signal="text_changed" from="Content/Divider/InputDecrypt/KeyEntry" to="." method="_on_key_entry_text_changed"]
+[connection signal="text_changed" from="Content/Divider/InputHash/Entry" to="." method="_on_input_hash_text_changed"]
