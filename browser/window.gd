@@ -56,7 +56,6 @@ func _on_bar_gui_input(event: InputEvent) -> void:
 	
 	
 	last_mouse_pos = get_global_mouse_position()
-	print(last_mouse_pos)
 
 
 # Handle window resizing from the edges
@@ -114,7 +113,6 @@ func _on_border_gui_input(event: InputEvent) -> void:
 	# Clamp in one direction
 	var delta_mouse = (cur_mouse_pos - last_mouse_pos) * resizing_dir
 	last_mouse_pos = cur_mouse_pos
-	print(delta_mouse)
 	
 	# Clamp to edges and reposition as needed
 	var target_size = size + delta_mouse
