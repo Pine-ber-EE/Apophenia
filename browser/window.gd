@@ -1,8 +1,11 @@
 class_name FakeWindow
 extends Control
 
-## Size of the window when not in full screen
+## Default size of the window when not in full screen
 @export var window_size: Vector2 = Vector2(960, 540)
+
+## Default position of the window when not in full screen
+@export var window_pos: Vector2 = Vector2(0, 0)
 
 ## Minimum size of the window
 @export var min_window_size: Vector2 = Vector2(200, 200)
@@ -123,3 +126,27 @@ func _on_border_gui_input(event: InputEvent) -> void:
 		target_size = target_size.clamp(min_window_size, viewport.size - position)
 	
 	size = target_size
+
+
+# Either set this window to be full-screen or make it windowed
+func _on_full_screen_pressed() -> void:
+	var viewport: Rect2 = get_viewport_rect()
+	
+	if size == viewport.size:
+		# Windowed
+		size = window_size
+		position = window_pos
+	else:
+		# Save size and position
+		window_size = size
+		window_pos = position
+		
+		# Full-screen
+		position = Vector2(0, 0)
+		size = viewport.size
+
+
+# Close this window
+func _on_close_pressed() -> void:
+	visible = false
+	queue_free()

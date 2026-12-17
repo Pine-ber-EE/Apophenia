@@ -25,7 +25,12 @@ func _on_gui_input(event: InputEvent) -> void:
 	
 	var window_packed: PackedScene = load(app_window)
 	var window_scene: FakeWindow = window_packed.instantiate()
+	
 	window_parent.add_child(window_scene)
+	if window_parent is WindowStack:
+		window_scene.gui_input.connect(
+			window_parent._on_window_gui_input.bind(window_scene)
+		)
 	
 	click_count = 0
 
