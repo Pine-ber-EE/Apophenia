@@ -19,9 +19,13 @@ func _process(delta: float) -> void:
 	var hourText
 	if hour < 10:
 		hourText = "0"+str(int(hour))
+	else:
+		hourText = str(int(hour))
 		
 	var minText
 	if minute < 10:
 		minText = "0"+str(int(minute))
+	else:
+		minText = str(int(minute))
 	
 	$time.text = hourText+":"+minText
