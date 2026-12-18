@@ -6,7 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://dwxaxny3fsnpj" path="res://title/titlecomputer.png" id="2_wosw1"]
 [ext_resource type="Texture2D" uid="uid://i1hlp465vems" path="res://title/titletitle.png" id="4_4rr2b"]
 [ext_resource type="Texture2D" uid="uid://c3dlhcddw1h3n" path="res://title/titlescreen.png" id="4_hiwto"]
+[ext_resource type="Texture2D" uid="uid://chphk5abu2kuj" path="res://assets/player2/player2froggo.png" id="4_w65of"]
+[ext_resource type="Script" uid="uid://dve2s0gi5kghr" path="res://assets/player2/froggo.gd" id="5_6civk"]
 [ext_resource type="Texture2D" uid="uid://23nqsmpsap1d" path="res://title/buttons.png" id="5_yql1r"]
+[ext_resource type="FontFile" uid="uid://d2p5ey3ongnyj" path="res://assets/DsDigib.ttf" id="6_7af2g"]
 [ext_resource type="Texture2D" uid="uid://cjo1xq5ra2lbe" path="res://title/highlight1.png" id="7_w65of"]
 [ext_resource type="Texture2D" uid="uid://b8k4gddjisb81" path="res://title/highlight2.png" id="8_ygloa"]
 
@@ -25,9 +28,28 @@ texture = ExtResource("1_4ignj")
 [node name="para2" type="Parallax2D" parent="." unique_id=1382311367]
 scroll_scale = Vector2(0.85, 0.85)
 
-[node name="Sprite2D" type="Sprite2D" parent="para2" unique_id=1976589163]
+[node name="conspiracy" type="Sprite2D" parent="para2" unique_id=1976589163]
 position = Vector2(147, 56)
 texture = ExtResource("2_b3w7a")
+
+[node name="froggo" type="Sprite2D" parent="para2" unique_id=3663156]
+position = Vector2(702, 172)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("4_w65of")
+script = ExtResource("5_6civk")
+
+[node name="time" type="Label" parent="para2/froggo" unique_id=569320142]
+offset_left = -55.0
+offset_top = 34.0
+offset_right = 52.0
+offset_bottom = 94.0
+rotation = -0.034906585
+theme_override_colors/font_color = Color(0.21568628, 0.21568628, 0.21568628, 1)
+theme_override_fonts/font = ExtResource("6_7af2g")
+theme_override_font_sizes/font_size = 40
+text = "time"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="para3" type="Parallax2D" parent="." unique_id=524111762]
 scroll_scale = Vector2(0.6, 0.6)
