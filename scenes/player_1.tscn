@@ -121,7 +121,7 @@ offset_top = 374.12296
 offset_right = 1161.6309
 offset_bottom = 534.1229
 texture = ExtResource("12_3wjnj")
-file = "res://desktop_files/a.txt"
+file = "res://desktop_files/OperationDirective.txt"
 app_window = "uid://32c2y25v8uyi"
 window_parent = NodePath("../WindowStack")
 
@@ -133,6 +133,7 @@ offset_right = 1160.469
 offset_bottom = 345.35577
 texture = ExtResource("14_3x8tk")
 files = [NodePath("../File2")]
+password = "0P3R4T10NTAIYAKI"
 app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")
 
