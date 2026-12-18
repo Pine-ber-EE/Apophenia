@@ -97,7 +97,7 @@ offset_top = 187.0
 offset_right = 180.0
 offset_bottom = 347.0
 texture = ExtResource("8_qgfdq")
-app_window = "uid://i1kvpmi7uxwt"
+app_window = "uid://cs2rgwldjwyf6"
 window_parent = NodePath("../WindowStack")
 
 [node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
