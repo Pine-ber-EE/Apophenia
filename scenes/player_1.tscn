@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cl2kr7sou7gx4" path="res://assets/player1/player1wall.png" id="1_gneq0"]
 [ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
 [ext_resource type="Texture2D" uid="uid://b6c1a710lci6c" path="res://assets/player1/player1decor.png" id="3_vod78"]
-[ext_resource type="Texture2D" uid="uid://cpat3tvofyg2a" path="res://assets/player1/player1wallpaper1.png" id="5_7m5b5"]
+[ext_resource type="Texture2D" uid="uid://cpat3tvofyg2a" path="res://assets/player1/player1wallpaper.png" id="5_7m5b5"]
 [ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="5_jkihx"]
 [ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="7_7m5b5"]
 [ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_cyakk"]

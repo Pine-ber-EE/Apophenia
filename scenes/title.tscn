@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://4kqknm73711f"]
+
+[ext_resource type="Texture2D" uid="uid://2wxlt0r7uf16" path="res://assets/title/titlewall.png" id="1_4ignj"]
+[ext_resource type="Texture2D" uid="uid://biawr0r38a2t2" path="res://assets/title/titledecor1.png" id="2_b3w7a"]
+[ext_resource type="Texture2D" uid="uid://bh7bw4l0ymlx3" path="res://assets/title/titlecomputer.png" id="2_wosw1"]
+[ext_resource type="Texture2D" uid="uid://i1hlp465vems" path="res://assets/title/titletitle.png" id="4_4rr2b"]
+[ext_resource type="Texture2D" uid="uid://23nqsmpsap1d" path="res://assets/title/buttons.png" id="5_yql1r"]
+
+[node name="title" type="Node2D" unique_id=1244700744]
+
+[node name="para1" type="Parallax2D" parent="." unique_id=186194197]
+
+[node name="background" type="Sprite2D" parent="para1" unique_id=809256100]
+position = Vector2(3, -18)
+scale = Vector2(1.1267436, 1.1409667)
+texture = ExtResource("1_4ignj")
+
+[node name="para2" type="Parallax2D" parent="." unique_id=1382311367]
+
+[node name="Sprite2D" type="Sprite2D" parent="para2" unique_id=1976589163]
+texture = ExtResource("2_b3w7a")
+
+[node name="para3" type="Parallax2D" parent="." unique_id=524111762]
+
+[node name="computer" type="Sprite2D" parent="para3" unique_id=1419958663]
+texture = ExtResource("2_wosw1")
+
+[node name="title" type="Sprite2D" parent="para3" unique_id=887883132]
+texture = ExtResource("4_4rr2b")
+
+[node name="buttons" type="Sprite2D" parent="para3" unique_id=1683738537]
+texture = ExtResource("5_yql1r")
+
+[node name="cameratemp" type="Camera2D" parent="." unique_id=720039570]
+zoom = Vector2(0.9, 0.9)
