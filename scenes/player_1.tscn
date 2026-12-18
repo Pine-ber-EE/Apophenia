@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="5_jkihx"]
 [ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="6_qgfdq"]
 [ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_cyakk"]
+[ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="7_jkihx"]
+[ext_resource type="Texture2D" uid="uid://cx6x3gdw06y8l" path="res://assets/appIcons/icon_7.png" id="8_qgfdq"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
 load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
@@ -61,10 +63,20 @@ render_target_update_mode = 4
 self_modulate = Color(0.48177606, 0.70713127, 0.8485847, 0.59607846)
 texture = ExtResource("6_qgfdq")
 
-[node name="App" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
+[node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_cyakk")
 
-[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=1174621360]
+[node name="Decoder" parent="computer/screen/SubViewport/Desktop" unique_id=1686836088 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 187.0
+offset_right = 180.0
+offset_bottom = 347.0
+texture = ExtResource("8_qgfdq")
+app_window = "uid://i1kvpmi7uxwt"
+window_parent = NodePath("../WindowStack")
+
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
 offset_right = -7.691162
 offset_bottom = -11.943298
 
