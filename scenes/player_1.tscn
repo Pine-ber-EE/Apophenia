@@ -66,6 +66,10 @@ texture = ExtResource("6_qgfdq")
 [node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_cyakk")
 
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
+offset_right = -7.691162
+offset_bottom = -11.943298
+
 [node name="Decoder" parent="computer/screen/SubViewport/Desktop" unique_id=1686836088 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
 layout_mode = 0
 offset_left = 20.0
@@ -75,10 +79,6 @@ offset_bottom = 347.0
 texture = ExtResource("8_qgfdq")
 app_window = "uid://i1kvpmi7uxwt"
 window_parent = NodePath("../WindowStack")
-
-[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
-offset_right = -7.691162
-offset_bottom = -11.943298
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
 zoom = Vector2(0.7, 0.7)

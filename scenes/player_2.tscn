@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="6_ne6jw"]
 [ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_b2c7a"]
 [ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="8_ne6jw"]
+[ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="9_t4bc4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3x45h"]
 size = Vector2(986.6599, 558.229)
@@ -66,6 +67,15 @@ texture = ExtResource("6_ne6jw")
 
 [node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_b2c7a")
+
+[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
+offset_top = 187.0
+offset_right = 180.0
+offset_bottom = 347.0
+texture = ExtResource("9_t4bc4")
+
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
+offset_left = 4.647217
 
 [node name="froggo" type="Sprite2D" parent="." unique_id=414764027]
 position = Vector2(-686, 131)

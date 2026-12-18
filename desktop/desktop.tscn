@@ -40,5 +40,14 @@ offset_bottom = 51.0
 app_window = "uid://d1ghw78ekpohw"
 window_parent = NodePath("../WindowStack")
 
+[node name="Chat" parent="." unique_id=977865950 node_paths=PackedStringArray("window_parent") instance=ExtResource("1_cg3fv")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 19.0
+offset_right = 52.0
+offset_bottom = 51.0
+app_window = "uid://d2smnx3r1dktp"
+window_parent = NodePath("../WindowStack")
+
 [node name="WindowStack" parent="." unique_id=1174621360 instance=ExtResource("2_87qqj")]
 layout_mode = 1

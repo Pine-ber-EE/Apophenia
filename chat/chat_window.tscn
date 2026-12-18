@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://d2smnx3r1dktp"]
+
+[ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_o4juk"]
+[ext_resource type="Script" uid="uid://bbgm3p811h8kt" path="res://chat/chat_window.gd" id="2_udftv"]
+
+[node name="ChatWindow" unique_id=287289825 instance=ExtResource("1_o4juk")]
+custom_minimum_size = Vector2(500, 350)
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+script = ExtResource("2_udftv")
+has_radio = true
+window_pos = Vector2(40, 40)
+
+[node name="Title" parent="Bar" parent_id_path=PackedInt32Array(922300062) index="2" unique_id=1747689448]
+text = "Messages"
+
+[node name="Content" type="VBoxContainer" parent="." index="3" unique_id=1909875629]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 47.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.97, 0.97)
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+
+[node name="Radio" type="HBoxContainer" parent="Content" index="0" unique_id=77348999]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Content/Radio" index="0" unique_id=779366545]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+text = "Frequency"
+
+[node name="Dial" type="SpinBox" parent="Content/Radio" index="1" unique_id=1604697759]
+layout_mode = 2
+min_value = 1.0
+max_value = 65535.0
+value = 1.0
+update_on_text_changed = true
+
+[node name="Tune" type="Button" parent="Content/Radio" index="2" unique_id=2060610875]
+layout_mode = 2
+text = "Tune"
+
+[node name="Status" type="Label" parent="Content" index="1" unique_id=983175517]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+text = "No Signal"
+
+[node name="Messages" type="RichTextLabel" parent="Content" index="2" unique_id=428207977]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+bbcode_enabled = true
+scroll_following = true
+
+[node name="InputRow" type="HBoxContainer" parent="Content" index="3" unique_id=295995796]
+layout_mode = 2
+
+[node name="Input" type="LineEdit" parent="Content/InputRow" index="0" unique_id=1274596024]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Type a message..."
+
+[node name="Send" type="Button" parent="Content/InputRow" index="1" unique_id=659072924]
+layout_mode = 2
+text = "Send"
+
+[connection signal="pressed" from="Content/Radio/Tune" to="." method="_on_tune_pressed"]
+[connection signal="text_submitted" from="Content/InputRow/Input" to="." method="_on_input_text_submitted"]
+[connection signal="pressed" from="Content/InputRow/Send" to="." method="_on_send_pressed"]
