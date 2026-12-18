@@ -126,7 +126,7 @@ offset_right = 128.0
 offset_bottom = 42.0
 theme_override_fonts/font = ExtResource("2_dtgyp")
 theme_override_font_sizes/font_size = 25
-text = "Browser"
+text = "Decoder"
 vertical_alignment = 1
 
 [node name="Content" type="Control" parent="." unique_id=40357574]
