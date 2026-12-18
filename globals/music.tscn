@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://6n6xsyls82ek"]
+
+[ext_resource type="AudioStream" uid="uid://bqog26ccop2yk" path="res://assets/taiyaki-jam-1-up.mp3" id="1_q3wc6"]
+
+[node name="Music" type="AudioStreamPlayer" unique_id=1753429072]
+stream = ExtResource("1_q3wc6")
+autoplay = true
