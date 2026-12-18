@@ -64,3 +64,9 @@ func open_comms():
 func show_message(sender, text):
 	history.append([sender, text])
 	message_recived.emit(sender, text)
+	
+func leave():
+	net.close()
+	comms_open = false
+	history.clear()
+	

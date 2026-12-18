@@ -12,6 +12,7 @@
 [ext_resource type="FontFile" uid="uid://d2p5ey3ongnyj" path="res://assets/DsDigib.ttf" id="6_7af2g"]
 [ext_resource type="Texture2D" uid="uid://cjo1xq5ra2lbe" path="res://title/highlight1.png" id="7_w65of"]
 [ext_resource type="Texture2D" uid="uid://b8k4gddjisb81" path="res://title/highlight2.png" id="8_ygloa"]
+[ext_resource type="Script" uid="uid://kwagt54tupvq" path="res://scenes/lobby.gd" id="10_w65of"]
 
 [node name="title" type="Node2D" unique_id=1244700744]
 position = Vector2(658, 441)
@@ -65,15 +66,89 @@ texture = ExtResource("2_wosw1")
 texture = ExtResource("4_4rr2b")
 
 [node name="highlight1" type="Sprite2D" parent="para3" unique_id=2079747583]
+unique_name_in_owner = true
 visible = false
 texture = ExtResource("7_w65of")
 
 [node name="highlight2" type="Sprite2D" parent="para3" unique_id=734140419]
+unique_name_in_owner = true
 visible = false
 texture = ExtResource("8_ygloa")
 
 [node name="buttons" type="Sprite2D" parent="para3" unique_id=1683738537]
 texture = ExtResource("5_yql1r")
 
+[node name="createbutton" type="Button" parent="." unique_id=1842821899]
+unique_name_in_owner = true
+offset_left = -312.0
+offset_top = -33.0
+offset_right = -22.0
+offset_bottom = 91.0
+offset_transform_position = Vector2(279, 117)
+flat = true
+
+[node name="joinbutton" type="Button" parent="." unique_id=312079585]
+unique_name_in_owner = true
+offset_left = 22.0
+offset_top = -62.0
+offset_right = 309.0
+offset_bottom = 69.0
+offset_transform_position = Vector2(30, -33)
+flat = true
+
 [node name="cameratemp" type="Camera2D" parent="." unique_id=720039570]
 zoom = Vector2(0.8, 0.8)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1473406094]
+visible = false
+script = ExtResource("10_w65of")
+
+[node name="greyscreen" type="ColorRect" parent="CanvasLayer" unique_id=1182813527]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.16565639, 0.16565642, 0.16565636, 0.7607843)
+
+[node name="center" type="CenterContainer" parent="CanvasLayer" unique_id=820948581]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="box" type="VBoxContainer" parent="CanvasLayer/center" unique_id=162315996]
+layout_mode = 2
+
+[node name="textbox" type="Label" parent="CanvasLayer/center/box" unique_id=873712666]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="codeinput" type="LineEdit" parent="CanvasLayer/center/box" unique_id=1817978231]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+placeholder_text = "enter room code"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/center/box" unique_id=1245777880]
+layout_mode = 2
+
+[node name="joinconfirm" type="Button" parent="CanvasLayer/center/box/HBoxContainer" unique_id=1735395743]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Join"
+
+[node name="exitbutton" type="Button" parent="CanvasLayer/center/box/HBoxContainer" unique_id=241861242]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Exit"
