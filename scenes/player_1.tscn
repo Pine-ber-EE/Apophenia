@@ -113,7 +113,7 @@ file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
 window_parent = NodePath("../WindowStack")
 
-[node name="File2" parent="computer/screen/SubViewport/Desktop" unique_id=1791919920 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
+[node name="Image" parent="computer/screen/SubViewport/Desktop" unique_id=1791919920 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
 visible = false
 layout_mode = 0
 offset_left = 1001.6309
@@ -121,8 +121,8 @@ offset_top = 374.12296
 offset_right = 1161.6309
 offset_bottom = 534.1229
 texture = ExtResource("12_3wjnj")
-file = "res://desktop_files/OperationDirective.txt"
-app_window = "uid://32c2y25v8uyi"
+file = "uid://bkos7tu50f0c"
+app_window = "uid://6xo4s16n8ptw"
 window_parent = NodePath("../WindowStack")
 
 [node name="ZipFile" parent="computer/screen/SubViewport/Desktop" unique_id=865392443 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("12_ngimn")]
@@ -132,7 +132,7 @@ offset_top = 185.35577
 offset_right = 1160.469
 offset_bottom = 345.35577
 texture = ExtResource("14_3x8tk")
-files = [NodePath("../File2")]
+files = [NodePath("../Image")]
 password = "0P3R4T10NTAIYAKI"
 app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")

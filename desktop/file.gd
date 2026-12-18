@@ -10,3 +10,5 @@ extends App
 func _modify_window(window: FakeWindow) -> void:
 	if window is TxtWindow:
 		window.update_txt_file(file)
+	elif window is ImgWindow:
+		window.update_img_file(file)
