@@ -165,5 +165,6 @@ func _on_enter_button_pressed() -> void:
 		$EnterButton.hide()
 		$WrongPass.hide()
 		$Label.text = "successfully extracted"
+		#plz implement the stuff needed here
 	else:
 		$WrongPass.show()
