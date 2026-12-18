@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_b2c7a"]
 [ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="8_ne6jw"]
 [ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="9_t4bc4"]
+[ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="10_jbo5h"]
+[ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="11_60kbs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3x45h"]
 size = Vector2(986.6599, 558.229)
@@ -76,6 +78,17 @@ texture = ExtResource("9_t4bc4")
 
 [node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
 offset_left = 4.647217
+
+[node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1062688156 node_paths=PackedStringArray("window_parent") instance=ExtResource("10_jbo5h")]
+layout_mode = 0
+offset_left = 995.95496
+offset_top = 14.783012
+offset_right = 1155.955
+offset_bottom = 174.78302
+texture = ExtResource("11_60kbs")
+file = "res://desktop_files/a_key.txt"
+app_window = "uid://32c2y25v8uyi"
+window_parent = NodePath("../WindowStack")
 
 [node name="froggo" type="Sprite2D" parent="." unique_id=414764027]
 position = Vector2(-686, 131)
