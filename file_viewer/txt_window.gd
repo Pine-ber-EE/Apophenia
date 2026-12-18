@@ -5,6 +5,7 @@ extends FakeWindow
 var txt_filename: String = ""
 
 @onready var contents: TextEdit = $Scroll/Contents
+@onready var title: Label = $Bar/Title
 
 
 func _ready() -> void:
@@ -19,3 +20,5 @@ func update_txt_file(new_filename: String = "") -> void:
 	var file = FileAccess.open(txt_filename, FileAccess.READ)
 	contents.text = file.get_as_text()
 	file.close()
+	
+	title.text = new_filename.get_file()

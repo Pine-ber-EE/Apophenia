@@ -113,11 +113,11 @@ vertical_alignment = 1
 layout_mode = 1
 offset_left = 22.0
 offset_top = 10.0
-offset_right = 128.0
+offset_right = 300.0
 offset_bottom = 42.0
 theme_override_fonts/font = ExtResource("2_gmpks")
 theme_override_font_sizes/font_size = 25
-text = "Browser"
+text = "Text File"
 vertical_alignment = 1
 
 [node name="Scroll" type="ScrollContainer" parent="." unique_id=1672397296]

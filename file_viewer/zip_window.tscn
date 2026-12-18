@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://c6f4mxrdeiqjj"]
+
+[ext_resource type="Script" uid="uid://yjr2vug8bwan" path="res://file_viewer/zip_window.gd" id="1_5g4is"]
+[ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="2_atku8"]
+
+[sub_resource type="Gradient" id="Gradient_uq5g2"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.8235294, 0.7607843, 0.827451, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8vqkf"]
+gradient = SubResource("Gradient_uq5g2")
+width = 25
+height = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5g4is"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+
+[sub_resource type="Gradient" id="Gradient_5g4is"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.23921569, 0.06666667, 0.2509804, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_oad3e"]
+gradient = SubResource("Gradient_5g4is")
+width = 256
+
+[node name="ZipWindow" type="Control" unique_id=287289825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5g4is")
+
+[node name="Border" type="ColorRect" parent="." unique_id=1814526547]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=1103652001]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.98, 0.98, 0.98, 1)
+
+[node name="Bar" type="ColorRect" parent="." unique_id=922300062]
+z_index = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 50.0
+grow_horizontal = 2
+mouse_filter = 1
+color = Color(0.21176471, 0.3647059, 0.6392157, 1)
+
+[node name="Close" type="TextureButton" parent="Bar" unique_id=83217856]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -49.0
+offset_top = 14.0
+offset_right = -24.0
+offset_bottom = 39.0
+grow_horizontal = 0
+texture_normal = SubResource("GradientTexture2D_8vqkf")
+
+[node name="Label" type="Label" parent="Bar/Close" unique_id=1009931431]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullScreen" type="TextureButton" parent="Bar" unique_id=1918540111]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -82.0
+offset_top = 14.0
+offset_right = -57.0
+offset_bottom = 39.0
+grow_horizontal = 0
+texture_normal = SubResource("GradientTexture2D_8vqkf")
+
+[node name="Label" type="Label" parent="Bar/FullScreen" unique_id=841967282]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+text = "[]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="Bar" unique_id=1747689448]
+layout_mode = 1
+offset_left = 22.0
+offset_top = 10.0
+offset_right = 504.0
+offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("2_atku8")
+theme_override_font_sizes/font_size = 25
+text = "Zip File"
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=1113669387]
+z_index = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -195.0
+offset_top = 84.0
+offset_right = -17.0
+offset_bottom = 134.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+theme_override_font_sizes/font_size = 36
+text = "Password:"
+
+[node name="Entry" type="LineEdit" parent="." unique_id=426159002]
+z_index = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -6.0
+offset_top = 80.0
+offset_right = 194.0
+offset_bottom = 140.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+theme_override_colors/caret_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_5g4is")
+
+[node name="EnterButton" type="TextureButton" parent="." unique_id=1094762883]
+z_index = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -128.0
+offset_top = 168.0
+offset_right = 128.0
+offset_bottom = 232.0
+grow_horizontal = 2
+texture_normal = SubResource("GradientTexture2D_oad3e")
+
+[node name="Label" type="Label" parent="EnterButton" unique_id=1417962419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Enter"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="gui_input" from="Border" to="." method="_on_border_gui_input"]
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
+[connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="Bar/FullScreen" to="." method="_on_full_screen_pressed"]
+[connection signal="pressed" from="EnterButton" to="." method="_on_enter_button_pressed"]
