@@ -11,7 +11,9 @@
 [ext_resource type="Texture2D" uid="uid://cx6x3gdw06y8l" path="res://assets/appIcons/icon_7.png" id="8_qgfdq"]
 [ext_resource type="Texture2D" uid="uid://bhpcadg4y2pji" path="res://assets/appIcons/icon_5.png" id="9_7m5b5"]
 [ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="11_xfu11"]
+[ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="12_3wjnj"]
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="12_ngimn"]
+[ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="14_3x8tk"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
 load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
@@ -102,10 +104,11 @@ window_parent = NodePath("../WindowStack")
 
 [node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
 layout_mode = 0
-offset_left = 266.0709
-offset_top = 239.93906
-offset_right = 298.0709
-offset_bottom = 271.93906
+offset_left = 1003.95496
+offset_top = 14.783012
+offset_right = 1163.955
+offset_bottom = 174.78302
+texture = ExtResource("12_3wjnj")
 file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
 window_parent = NodePath("../WindowStack")
@@ -113,20 +116,22 @@ window_parent = NodePath("../WindowStack")
 [node name="File2" parent="computer/screen/SubViewport/Desktop" unique_id=1791919920 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
 visible = false
 layout_mode = 0
-offset_left = 270.719
-offset_top = 461.68365
-offset_right = 302.719
-offset_bottom = 493.68365
+offset_left = 1001.6309
+offset_top = 374.12296
+offset_right = 1161.6309
+offset_bottom = 534.1229
+texture = ExtResource("12_3wjnj")
 file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
 window_parent = NodePath("../WindowStack")
 
 [node name="ZipFile" parent="computer/screen/SubViewport/Desktop" unique_id=865392443 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("12_ngimn")]
 layout_mode = 0
-offset_left = 266.0709
-offset_top = 362.75143
-offset_right = 298.0709
-offset_bottom = 394.75143
+offset_left = 1000.46893
+offset_top = 185.35577
+offset_right = 1160.469
+offset_bottom = 345.35577
+texture = ExtResource("14_3x8tk")
 files = [NodePath("../File2")]
 app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")
