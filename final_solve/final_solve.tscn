@@ -40,6 +40,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_geep0")
+window_size = Vector2(960, 560)
+min_window_size = Vector2(960, 560)
 
 [node name="Border" type="ColorRect" parent="." unique_id=1814526547]
 z_index = 1
@@ -152,41 +154,42 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Report" type="Control" parent="Content" unique_id=1460426452]
-anchors_preset = 0
-offset_left = 9.0
-offset_top = -144.0
-offset_right = 1129.0
-offset_bottom = -144.0
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
 
 [node name="Label" type="Label" parent="Content/Report" unique_id=2130064251]
 layout_mode = 0
-offset_top = 164.0
+offset_top = 12.0
 offset_right = 160.0
-offset_bottom = 228.0
+offset_bottom = 76.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 36
+theme_override_font_sizes/font_size = 32
 text = "Report"
 
 [node name="Entry" type="TextEdit" parent="Content/Report" unique_id=951483401]
-layout_mode = 0
-offset_top = 236.0
-offset_right = 1092.0
-offset_bottom = 439.0
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 80.0
+offset_bottom = 303.0
+grow_horizontal = 2
 theme_override_colors/caret_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
-theme_override_font_sizes/font_size = 36
+theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_8fq27")
 placeholder_text = "..."
 
 [node name="EnterButton" type="TextureButton" parent="Content" unique_id=832793977]
 layout_mode = 1
-anchors_preset = -1
+anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -152.0
+offset_left = -128.0
 offset_top = 328.0
-offset_right = 104.0
+offset_right = 128.0
 offset_bottom = 392.0
 grow_horizontal = 2
 texture_normal = SubResource("GradientTexture2D_oad3e")
@@ -206,16 +209,13 @@ vertical_alignment = 1
 [node name="SuccessLabel" type="Label" parent="Content" unique_id=391782448]
 visible = false
 layout_mode = 1
-anchors_preset = 12
-anchor_top = 1.0
+anchors_preset = 10
 anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = -161.0
-offset_bottom = -106.0
+offset_top = 424.0
+offset_bottom = 469.0
 grow_horizontal = 2
-grow_vertical = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 32
 text = "The truth is *placeholder*..."
 horizontal_alignment = 1
 autowrap_mode = 2
@@ -223,18 +223,13 @@ autowrap_mode = 2
 [node name="FailLabel" type="Label" parent="Content" unique_id=824341515]
 visible = false
 layout_mode = 1
-anchors_preset = 12
-anchor_top = 1.0
+anchors_preset = 10
 anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 98.0
-offset_top = -161.0
-offset_right = -98.0
-offset_bottom = -48.0
+offset_top = 424.0
+offset_bottom = 469.0
 grow_horizontal = 2
-grow_vertical = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 32
 text = "Perhaps we should check if there's more to the truth..."
 horizontal_alignment = 1
 autowrap_mode = 2

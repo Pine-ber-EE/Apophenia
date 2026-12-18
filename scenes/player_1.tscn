@@ -67,13 +67,22 @@ texture = ExtResource("6_qgfdq")
 [node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_cyakk")
 
-[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
+[node name="Solve" parent="computer/screen/SubViewport/Desktop" unique_id=1367681315 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
+layout_mode = 0
+offset_left = 204.0
+offset_top = 19.0
+offset_right = 364.0
+offset_bottom = 179.0
+app_window = "uid://m00y8xncbf7q"
+window_parent = NodePath("../WindowStack")
+
+[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=977865950]
 offset_top = 367.0
 offset_right = 180.0
 offset_bottom = 527.0
 texture = ExtResource("7_7m5b5")
 
-[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="5" unique_id=1174621360]
 offset_right = -7.691162
 offset_bottom = -11.943298
 
