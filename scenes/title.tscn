@@ -3,9 +3,12 @@
 [ext_resource type="Texture2D" uid="uid://2wxlt0r7uf16" path="res://title/titlewall.png" id="1_4ignj"]
 [ext_resource type="Script" uid="uid://xnyrpblm0pv7" path="res://title/title.gd" id="1_4rr2b"]
 [ext_resource type="Texture2D" uid="uid://biawr0r38a2t2" path="res://title/titledecor1.png" id="2_b3w7a"]
-[ext_resource type="Texture2D" uid="uid://bh7bw4l0ymlx3" path="res://title/titlecomputer.png" id="2_wosw1"]
+[ext_resource type="Texture2D" uid="uid://dwxaxny3fsnpj" path="res://title/titlecomputer.png" id="2_wosw1"]
 [ext_resource type="Texture2D" uid="uid://i1hlp465vems" path="res://title/titletitle.png" id="4_4rr2b"]
+[ext_resource type="Texture2D" uid="uid://c3dlhcddw1h3n" path="res://title/titlescreen.png" id="4_hiwto"]
 [ext_resource type="Texture2D" uid="uid://23nqsmpsap1d" path="res://title/buttons.png" id="5_yql1r"]
+[ext_resource type="Texture2D" uid="uid://cjo1xq5ra2lbe" path="res://title/highlight1.png" id="7_w65of"]
+[ext_resource type="Texture2D" uid="uid://b8k4gddjisb81" path="res://title/highlight2.png" id="8_ygloa"]
 
 [node name="title" type="Node2D" unique_id=1244700744]
 position = Vector2(658, 441)
@@ -30,11 +33,22 @@ texture = ExtResource("2_b3w7a")
 scroll_scale = Vector2(0.6, 0.6)
 scroll_offset = Vector2(238, 108)
 
+[node name="screen" type="Sprite2D" parent="para3" unique_id=1459381034]
+texture = ExtResource("4_hiwto")
+
 [node name="computer" type="Sprite2D" parent="para3" unique_id=1419958663]
 texture = ExtResource("2_wosw1")
 
 [node name="title" type="Sprite2D" parent="para3" unique_id=887883132]
 texture = ExtResource("4_4rr2b")
+
+[node name="highlight1" type="Sprite2D" parent="para3" unique_id=2079747583]
+visible = false
+texture = ExtResource("7_w65of")
+
+[node name="highlight2" type="Sprite2D" parent="para3" unique_id=734140419]
+visible = false
+texture = ExtResource("8_ygloa")
 
 [node name="buttons" type="Sprite2D" parent="para3" unique_id=1683738537]
 texture = ExtResource("5_yql1r")
