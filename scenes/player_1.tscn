@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://b6c1a710lci6c" path="res://assets/player1/player1decor.png" id="3_vod78"]
 [ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="5_jkihx"]
 [ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="6_qgfdq"]
+[ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="7_7m5b5"]
 [ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_cyakk"]
 [ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="7_jkihx"]
 [ext_resource type="Texture2D" uid="uid://cx6x3gdw06y8l" path="res://assets/appIcons/icon_7.png" id="8_qgfdq"]
@@ -65,6 +66,12 @@ texture = ExtResource("6_qgfdq")
 
 [node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_cyakk")
+
+[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
+offset_top = 367.0
+offset_right = 180.0
+offset_bottom = 527.0
+texture = ExtResource("7_7m5b5")
 
 [node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
 offset_right = -7.691162

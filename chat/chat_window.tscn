@@ -23,7 +23,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 47.0
+offset_top = 51.000004
+offset_bottom = 4.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.97, 0.97)
@@ -39,6 +40,7 @@ layout_mode = 2
 text = "Frequency"
 
 [node name="Dial" type="SpinBox" parent="Content/Radio" index="1" unique_id=1604697759]
+self_modulate = Color(0.5568628, 0.4, 0.5647059, 1)
 layout_mode = 2
 min_value = 1.0
 max_value = 65535.0
