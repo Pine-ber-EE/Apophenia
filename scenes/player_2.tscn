@@ -64,7 +64,7 @@ render_target_update_mode = 4
 self_modulate = Color(0.48177606, 0.70713127, 0.8485847, 0.59607846)
 texture = ExtResource("6_ne6jw")
 
-[node name="App" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
+[node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
 texture = ExtResource("7_b2c7a")
 
 [node name="froggo" type="Sprite2D" parent="." unique_id=414764027]
