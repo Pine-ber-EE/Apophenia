@@ -75,6 +75,9 @@ placeholder_text = "Type a message..."
 layout_mode = 2
 text = "Send"
 
+[node name="Label" parent="." index="4" unique_id=662438070]
+visible = false
+
 [connection signal="pressed" from="Content/Radio/Tune" to="." method="_on_tune_pressed"]
 [connection signal="text_submitted" from="Content/InputRow/Input" to="." method="_on_input_text_submitted"]
 [connection signal="pressed" from="Content/InputRow/Send" to="." method="_on_send_pressed"]

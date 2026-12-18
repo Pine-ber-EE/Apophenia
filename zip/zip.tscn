@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b5agcdr4ybe64"]
+
+[ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_qe5yd"]
+
+[node name="Zip" unique_id=287289825 instance=ExtResource("1_qe5yd")]
+
+[node name="Title" parent="Bar" parent_id_path=PackedInt32Array(922300062) index="2" unique_id=1747689448]
+text = "Zip file"
+
+[node name="Label" parent="." index="3" unique_id=662438070]
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+text = "password:"
+
+[node name="LineEdit" type="LineEdit" parent="." index="4" unique_id=1109222387]
+z_index = 1
+layout_mode = 0
+offset_left = 190.0
+offset_top = 68.0
+offset_right = 258.5
+offset_bottom = 99.0

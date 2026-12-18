@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d4d0nkqcqk2w"]
+
+[ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_p01mx"]
+
+[node name="Txt" unique_id=287289825 instance=ExtResource("1_p01mx")]
+
+[node name="Title" parent="Bar" parent_id_path=PackedInt32Array(922300062) index="2" unique_id=1747689448]
+text = "txt file"
+
+[node name="Label" parent="." index="3" unique_id=662438070]
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+text = "txt"
