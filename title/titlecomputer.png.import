@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://23nqsmpsap1d"
-path="res://.godot/imported/buttons.png-e03c027900ed136c626019388a852b06.ctex"
+uid="uid://bh7bw4l0ymlx3"
+path="res://.godot/imported/titlecomputer.png-f55cb41c9572ff40df23a2a3d1b58755.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/title/buttons.png"
-dest_files=["res://.godot/imported/buttons.png-e03c027900ed136c626019388a852b06.ctex"]
+source_file="res://title/titlecomputer.png"
+dest_files=["res://.godot/imported/titlecomputer.png-f55cb41c9572ff40df23a2a3d1b58755.ctex"]
 
 [params]
 
