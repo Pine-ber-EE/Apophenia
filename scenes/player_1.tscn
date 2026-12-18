@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="7_jkihx"]
 [ext_resource type="Texture2D" uid="uid://cx6x3gdw06y8l" path="res://assets/appIcons/icon_7.png" id="8_qgfdq"]
 [ext_resource type="Texture2D" uid="uid://bhpcadg4y2pji" path="res://assets/appIcons/icon_5.png" id="9_7m5b5"]
+[ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="11_xfu11"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
 load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
@@ -96,6 +97,16 @@ offset_right = 180.0
 offset_bottom = 347.0
 texture = ExtResource("8_qgfdq")
 app_window = "uid://i1kvpmi7uxwt"
+window_parent = NodePath("../WindowStack")
+
+[node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
+layout_mode = 0
+offset_left = 266.0709
+offset_top = 239.93906
+offset_right = 298.0709
+offset_bottom = 271.93906
+file = "res://desktop_files/a.txt"
+app_window = "uid://32c2y25v8uyi"
 window_parent = NodePath("../WindowStack")
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]

@@ -1,3 +1,4 @@
+class_name App
 extends TextureRect
 
 ## The scene to open for this app
@@ -31,8 +32,13 @@ func _on_gui_input(event: InputEvent) -> void:
 		window_scene.gui_input.connect(
 			window_parent._on_window_gui_input.bind(window_scene)
 		)
+	_modify_window(window_scene)
 	
 	click_count = 0
+
+# Placeholder function for subclasses to modify the created window
+func _modify_window(window: FakeWindow) -> void:
+	return
 
 
 func _on_focus_exited() -> void:
