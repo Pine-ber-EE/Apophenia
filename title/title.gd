@@ -12,8 +12,6 @@ func _process(delta: float) -> void:
 	my = get_global_mouse_position().y
 	position.x = 25*dist_calc(mx)
 	position.y = 25*dist_calc(my)
-	
-	print(position.x)
 
 func dist_calc(num: float):
 	return 2/(1+exp(-0.01*num))-1	
