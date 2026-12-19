@@ -73,9 +73,9 @@ texture = ExtResource("5_7m5b5")
 texture = ExtResource("7_cyakk")
 
 [node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
-offset_top = 367.0
+offset_top = 322.0
 offset_right = 180.0
-offset_bottom = 527.0
+offset_bottom = 482.0
 texture = ExtResource("7_7m5b5")
 
 [node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
@@ -95,9 +95,9 @@ window_parent = NodePath("../WindowStack")
 [node name="Decoder" parent="computer/screen/SubViewport/Desktop" unique_id=1686836088 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
 layout_mode = 0
 offset_left = 20.0
-offset_top = 187.0
+offset_top = 169.0
 offset_right = 180.0
-offset_bottom = 347.0
+offset_bottom = 329.0
 texture = ExtResource("8_qgfdq")
 app_window = "uid://cs2rgwldjwyf6"
 window_parent = NodePath("../WindowStack")
@@ -105,9 +105,9 @@ window_parent = NodePath("../WindowStack")
 [node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
 layout_mode = 0
 offset_left = 1000.4689
-offset_top = 189.90439
+offset_top = 315.9044
 offset_right = 1160.4689
-offset_bottom = 349.9044
+offset_bottom = 475.9044
 texture = ExtResource("12_3wjnj")
 file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
@@ -128,9 +128,9 @@ window_parent = NodePath("../WindowStack")
 [node name="ZipFile" parent="computer/screen/SubViewport/Desktop" unique_id=865392443 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("12_ngimn")]
 layout_mode = 0
 offset_left = 994.6588
-offset_top = 364.57434
+offset_top = 464.57434
 offset_right = 1154.6589
-offset_bottom = 524.57434
+offset_bottom = 624.57434
 texture = ExtResource("14_3x8tk")
 files = [NodePath("../Image")]
 password = "0P3R4T10NTAIYAKI"

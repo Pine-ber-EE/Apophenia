@@ -3,6 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_o4juk"]
 [ext_resource type="Script" uid="uid://bbgm3p811h8kt" path="res://chat/chat_window.gd" id="2_udftv"]
 
+[sub_resource type="Theme" id="Theme_e8fo3"]
+default_font_size = 24
+
 [node name="ChatWindow" unique_id=287289825 instance=ExtResource("1_o4juk")]
 custom_minimum_size = Vector2(500, 350)
 anchors_preset = 0
@@ -37,11 +40,13 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Content/Radio" index="0" unique_id=779366545]
 modulate = Color(0, 0, 0, 1)
 layout_mode = 2
+theme_override_font_sizes/font_size = 30
 text = "Frequency"
 
 [node name="Dial" type="SpinBox" parent="Content/Radio" index="1" unique_id=1604697759]
 self_modulate = Color(0.5568628, 0.4, 0.5647059, 1)
 layout_mode = 2
+theme = SubResource("Theme_e8fo3")
 min_value = 1.0
 max_value = 65535.0
 value = 1.0
@@ -49,11 +54,13 @@ update_on_text_changed = true
 
 [node name="Tune" type="Button" parent="Content/Radio" index="2" unique_id=2060610875]
 layout_mode = 2
+theme_override_font_sizes/font_size = 24
 text = "Tune"
 
 [node name="Status" type="Label" parent="Content" index="1" unique_id=983175517]
 modulate = Color(0, 0, 0, 1)
 layout_mode = 2
+theme_override_font_sizes/font_size = 30
 text = "No Signal"
 
 [node name="Messages" type="RichTextLabel" parent="Content" index="2" unique_id=428207977]

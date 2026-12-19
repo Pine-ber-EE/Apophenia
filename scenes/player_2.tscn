@@ -82,9 +82,9 @@ offset_left = 4.647217
 [node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1062688156 node_paths=PackedStringArray("window_parent") instance=ExtResource("10_jbo5h")]
 layout_mode = 0
 offset_left = 986.3812
-offset_top = 433.3571
+offset_top = 450.3571
 offset_right = 1146.3813
-offset_bottom = 593.3572
+offset_bottom = 610.3572
 texture = ExtResource("11_60kbs")
 file = "res://desktop_files/a_key.txt"
 app_window = "uid://32c2y25v8uyi"
