@@ -104,10 +104,10 @@ window_parent = NodePath("../WindowStack")
 
 [node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
 layout_mode = 0
-offset_left = 1003.95496
-offset_top = 14.783012
-offset_right = 1163.955
-offset_bottom = 174.78302
+offset_left = 1000.4689
+offset_top = 189.90439
+offset_right = 1160.4689
+offset_bottom = 349.9044
 texture = ExtResource("12_3wjnj")
 file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
@@ -127,10 +127,10 @@ window_parent = NodePath("../WindowStack")
 
 [node name="ZipFile" parent="computer/screen/SubViewport/Desktop" unique_id=865392443 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("12_ngimn")]
 layout_mode = 0
-offset_left = 1000.46893
-offset_top = 185.35577
-offset_right = 1160.469
-offset_bottom = 345.35577
+offset_left = 994.6588
+offset_top = 364.57434
+offset_right = 1154.6589
+offset_bottom = 524.57434
 texture = ExtResource("14_3x8tk")
 files = [NodePath("../Image")]
 password = "0P3R4T10NTAIYAKI"

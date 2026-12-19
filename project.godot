@@ -14,6 +14,7 @@ config/name="Apophenia"
 run/main_scene="uid://4kqknm73711f"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
+<<<<<<<Updatedupstreamrun/main_scene="uid://4kqknm73711f"
 
 [autoload]
 
@@ -27,6 +28,10 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+
+[gui]
+
+theme/custom_font="uid://dcsix1fvn0srx"
 
 [input]
 

@@ -13,6 +13,7 @@ width = 25
 height = 25
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tfrh7"]
+bg_color = Color(0.5568628, 0.4, 0.5647059, 1)
 border_width_left = 4
 border_width_right = 4
 
@@ -146,7 +147,7 @@ offset_top = 17.0
 offset_right = 196.0
 offset_bottom = 51.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 30
 text = "Decode Option:"
 
 [node name="Option" type="OptionButton" parent="Content" unique_id=2025125435]
@@ -191,7 +192,7 @@ offset_right = -16.0
 offset_bottom = 31.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 30
 text = "Encrypted Text"
 
 [node name="Entry" type="TextEdit" parent="Content/Divider/InputDecrypt" unique_id=2110837224]
@@ -209,8 +210,8 @@ size_flags_vertical = 3
 theme_override_colors/caret_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
-theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_colors/font_placeholder_color = Color(0.5568628, 0.4, 0.5647059, 1)
+theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 placeholder_text = "Encrypted"
 
@@ -224,7 +225,7 @@ offset_top = -148.0
 offset_right = 0.065979004
 offset_bottom = -114.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 30
 text = "Key"
 
 [node name="KeyEntry" type="TextEdit" parent="Content/Divider/InputDecrypt" unique_id=586631474]
@@ -243,8 +244,8 @@ size_flags_vertical = 3
 theme_override_colors/caret_color = Color(0, 0, 0, 1)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
-theme_override_colors/font_placeholder_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_colors/font_placeholder_color = Color(0.5568628, 0.4, 0.5647059, 1)
+theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 placeholder_text = "Decryption Key"
 
@@ -299,7 +300,7 @@ offset_top = 8.0
 offset_bottom = 31.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 30
 text = "Decrypted Text"
 
 [node name="Entry" type="TextEdit" parent="Content/Divider/Output" unique_id=902404399]
@@ -314,8 +315,8 @@ grow_vertical = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
-theme_override_colors/font_placeholder_color = Color(0.25, 0.25, 0.25, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_colors/font_placeholder_color = Color(0.5568628, 0.4, 0.5647059, 1)
+theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_kw2ir")
 theme_override_styles/read_only = SubResource("StyleBoxFlat_dtgyp")
 placeholder_text = "Decrypted"

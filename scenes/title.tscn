@@ -11,8 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://23nqsmpsap1d" path="res://title/buttons.png" id="5_yql1r"]
 [ext_resource type="FontFile" uid="uid://d2p5ey3ongnyj" path="res://assets/DsDigib.ttf" id="6_7af2g"]
 [ext_resource type="Texture2D" uid="uid://cjo1xq5ra2lbe" path="res://title/highlight1.png" id="7_w65of"]
-[ext_resource type="Texture2D" uid="uid://b8k4gddjisb81" path="res://title/highlight2.png" id="8_ygloa"]
+[ext_resource type="Texture2D" uid="uid://b5vlk408ig46s" path="res://title/highlight2.png" id="8_ygloa"]
 [ext_resource type="Script" uid="uid://kwagt54tupvq" path="res://scenes/lobby.gd" id="10_w65of"]
+[ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="14_81wt4"]
+[ext_resource type="FontFile" uid="uid://dcsix1fvn0srx" path="res://assets/VT323.ttf" id="15_kcc3o"]
 
 [node name="title" type="Node2D" unique_id=1244700744]
 position = Vector2(658, 441)
@@ -54,9 +56,10 @@ vertical_alignment = 1
 
 [node name="para3" type="Parallax2D" parent="." unique_id=524111762]
 scroll_scale = Vector2(0.6, 0.6)
-scroll_offset = Vector2(238, 108)
+scroll_offset = Vector2(235, 120)
 
 [node name="screen" type="Sprite2D" parent="para3" unique_id=1459381034]
+position = Vector2(0, 1)
 texture = ExtResource("4_hiwto")
 
 [node name="computer" type="Sprite2D" parent="para3" unique_id=1419958663]
@@ -110,12 +113,14 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.16565639, 0.16565642, 0.16565636, 0.7607843)
+color = Color(0.21176471, 0.3647059, 0.6392157, 0.7254902)
 
 [node name="center" type="CenterContainer" parent="CanvasLayer" unique_id=820948581]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -125,6 +130,7 @@ layout_mode = 2
 [node name="textbox" type="Label" parent="CanvasLayer/center/box" unique_id=873712666]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("14_81wt4")
 theme_override_font_sizes/font_size = 40
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -133,6 +139,8 @@ vertical_alignment = 1
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 60)
 layout_mode = 2
+theme_override_colors/font_placeholder_color = Color(0.8235294, 0.7607843, 0.827451, 0.6627451)
+theme_override_fonts/font = ExtResource("15_kcc3o")
 theme_override_font_sizes/font_size = 32
 placeholder_text = "enter room code"
 
@@ -143,6 +151,7 @@ layout_mode = 2
 unique_name_in_owner = true
 custom_minimum_size = Vector2(180, 60)
 layout_mode = 2
+theme_override_fonts/font = ExtResource("14_81wt4")
 theme_override_font_sizes/font_size = 32
 text = "Join"
 
@@ -150,5 +159,6 @@ text = "Join"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(160, 60)
 layout_mode = 2
+theme_override_fonts/font = ExtResource("14_81wt4")
 theme_override_font_sizes/font_size = 32
 text = "Exit"
