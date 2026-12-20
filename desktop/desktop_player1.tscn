@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="5_0vbeh"]
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="6_5xvcm"]
 [ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="7_y6yxn"]
+[ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="9_5xvcm"]
 
 [node name="Desktop" type="Control" unique_id=902319377]
 layout_mode = 3
@@ -114,7 +115,7 @@ offset_right = -32.0
 offset_bottom = -40.0
 grow_horizontal = 0
 grow_vertical = 0
-texture = ExtResource("5_0vbeh")
+texture = ExtResource("9_5xvcm")
 file = "uid://bkos7tu50f0c"
 app_window = "uid://6xo4s16n8ptw"
 window_parent = NodePath("../WindowStack")
