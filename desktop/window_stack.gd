@@ -1,6 +1,14 @@
 class_name WindowStack
 extends Control
 
+
+## The text to put into the OS label
+@export var os_name: String = "Taiyaki"
+
+# The OS label
+@onready var os_label: Label = $Bar/MenuButton/Label
+
+
 # Dictionary of windows to their buttons on the bar
 var window_to_button: Dictionary[FakeWindow, TextureButton] = {}
 
@@ -10,6 +18,10 @@ var button_to_window: Dictionary[TextureButton, FakeWindow] = {}
 @onready var windows: HBoxContainer = $Bar/ScrollBar/Windows
 @onready var window_button: TextureButton = $Bar/ScrollBar/Windows/WindowButton
 @onready var label: Label = $Bar/ScrollBar/Windows/WindowButton/Label
+
+
+func _ready() -> void:
+	os_label.text = os_name
 
 
 # Sets up a window for focus effects and on the bar
