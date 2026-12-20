@@ -29,6 +29,8 @@ Play with a friend to discover clues and solve the mystery in this two player pu
 
 inspired by oneshot and last seen online
 
+no ai was used! :D
+
 ## credits:
 
 luminous - code, music

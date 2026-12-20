@@ -25,6 +25,9 @@ func _process(delta: float) -> void:
 		hourText = "0"+str(int(hour))
 	else:
 		hourText = str(int(hour))
+	
+	while int(minute) <= 0:
+		minute = minute + 60
 		
 	var minText
 	if minute < 10:
