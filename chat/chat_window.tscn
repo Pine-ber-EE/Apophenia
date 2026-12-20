@@ -83,6 +83,7 @@ layout_mode = 2
 [node name="Input" type="LineEdit" parent="Content/InputRow" index="0" unique_id=1274596024]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
 placeholder_text = "Type a message..."
 
 [node name="Send" type="Button" parent="Content/InputRow" index="1" unique_id=659072924]
