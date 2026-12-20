@@ -1,8 +1,6 @@
 extends FakeWindow
 
 #radio or not
-@export var has_radio = true
-
 @onready var radio = $Content/Radio
 @onready var dial = $Content/Radio/Dial
 @onready var status = $Content/Status
@@ -11,11 +9,16 @@ extends FakeWindow
 @onready var send_button = $Content/InputRow/Send
 
 func _ready():
-	radio.visible = has_radio
+	radio.visible = Comms.is_lys
 	Comms.connected.connect(_on_comms_connected)
 	Comms.notconnected.connect(_on_comms_notconnected)
 	Comms.message_recived.connect(_on_message_recived)
 	set_chat_enabled(Comms.comms_open)
+	
+	if Comms.comms_open:
+		status.text = "Connected"
+	for line in Comms.history:
+		_on_message_recived(line[0], line[1])
 	
 func _on_tune_pressed():
 	Comms.tune(int(dial.value))
