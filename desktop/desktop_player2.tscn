@@ -13,8 +13,10 @@
 [ext_resource type="PackedScene" uid="uid://qr35qjhys23y" path="res://scenes/error_1.tscn" id="11_nhpf0"]
 [ext_resource type="PackedScene" uid="uid://3uqp8pnp08hb" path="res://scenes/bluescreen.tscn" id="12_0hiew"]
 [ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="15_6t5p4"]
+[ext_resource type="PackedScene" uid="uid://d107bpovqhrn3" path="res://scenes/end_scene.tscn" id="16_6t5p4"]
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="16_m2hqe"]
 [ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="17_hdfpw"]
+[ext_resource type="PackedScene" uid="uid://bfhfaqe8pcpj7" path="res://scenes/end_scene2.tscn" id="17_m2hqe"]
 
 [sub_resource type="Animation" id="Animation_y6yxn"]
 length = 0.001
@@ -778,10 +780,10 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -192.0
-offset_top = -200.0
-offset_right = -32.0
-offset_bottom = -40.0
+offset_left = -183.0
+offset_top = -381.0
+offset_right = -23.0
+offset_bottom = -221.0
 grow_horizontal = 0
 grow_vertical = 0
 texture = ExtResource("15_6t5p4")
@@ -796,10 +798,10 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -919.0
-offset_top = -475.0
-offset_right = -758.99976
-offset_bottom = -315.0
+offset_left = -191.0
+offset_top = -391.0
+offset_right = -30.999756
+offset_bottom = -231.0
 grow_horizontal = 0
 grow_vertical = 0
 texture = ExtResource("17_hdfpw")
@@ -1121,6 +1123,16 @@ offset_bottom = -275.0
 [node name="bluescreen" parent="Ending" unique_id=606624521 instance=ExtResource("12_0hiew")]
 visible = false
 z_index = 5
+layout_mode = 1
+
+[node name="WinWindow" parent="Ending" unique_id=287289825 instance=ExtResource("16_6t5p4")]
+visible = false
+z_index = 10
+layout_mode = 1
+
+[node name="WinWindow2" parent="Ending" unique_id=602029830 instance=ExtResource("17_m2hqe")]
+visible = false
+z_index = 11
 layout_mode = 1
 
 [connection signal="animation_finished" from="AnimationPlayer" to="Ending" method="_on_animation_player_animation_finished"]
