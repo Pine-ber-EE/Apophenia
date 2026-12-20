@@ -16,6 +16,12 @@
 [ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="14_81wt4"]
 [ext_resource type="FontFile" uid="uid://dcsix1fvn0srx" path="res://assets/VT323.ttf" id="15_kcc3o"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kcc3o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6rcc6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ah8jo"]
+
 [node name="title" type="Node2D" unique_id=1244700744]
 position = Vector2(658, 441)
 script = ExtResource("1_4rr2b")
@@ -126,12 +132,19 @@ grow_vertical = 2
 [node name="box" type="VBoxContainer" parent="CanvasLayer/center" unique_id=162315996]
 layout_mode = 2
 
-[node name="textbox" type="Label" parent="CanvasLayer/center/box" unique_id=873712666]
+[node name="textbox" type="LineEdit" parent="CanvasLayer/center/box" unique_id=1971164462]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_uneditable_color = Color(1, 1, 1, 1)
+theme_override_colors/font_placeholder_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 40
-horizontal_alignment = 1
-vertical_alignment = 1
+theme_override_styles/normal = SubResource("StyleBoxEmpty_kcc3o")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_6rcc6")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ah8jo")
+alignment = 1
+editable = false
+expand_to_text_length = true
 
 [node name="codeinput" type="LineEdit" parent="CanvasLayer/center/box" unique_id=1817978231]
 unique_name_in_owner = true
