@@ -23,6 +23,10 @@ var resizing_bottom_right = false
 var resizing_dir = Vector2.ZERO
 
 
+func _gui_input(_event: InputEvent) -> void:
+	_update_cursor()
+
+
 # Move the window on drag
 func _on_bar_gui_input(event: InputEvent) -> void:
 	if event.is_action_released("interact"):
@@ -157,3 +161,20 @@ func _on_full_screen_pressed() -> void:
 func _on_close_pressed() -> void:
 	visible = false
 	queue_free()
+
+
+func _update_cursor() -> void:
+	# Update cursor to show resizing icon
+	if resizing:
+		return
+	
+	var local_mouse_pos = get_local_mouse_position()
+	if abs(local_mouse_pos.x) <= WINDOW_BOUND.x or abs(size.x - local_mouse_pos.x) <= WINDOW_BOUND.x:
+		# Horizontal
+		mouse_default_cursor_shape = Control.CURSOR_HSIZE
+	elif abs(local_mouse_pos.y) <= WINDOW_BOUND.y or abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
+		# Vertical
+		mouse_default_cursor_shape = Control.CURSOR_VSIZE
+	else:
+		# Reset cursor
+		mouse_default_cursor_shape = Control.CURSOR_ARROW
