@@ -172,7 +172,7 @@ func _update_cursor() -> void:
 	if abs(local_mouse_pos.x) <= WINDOW_BOUND.x or abs(size.x - local_mouse_pos.x) <= WINDOW_BOUND.x:
 		# Horizontal
 		mouse_default_cursor_shape = Control.CURSOR_HSIZE
-	elif abs(local_mouse_pos.y) <= WINDOW_BOUND.y or abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
+	elif abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
 		# Vertical
 		mouse_default_cursor_shape = Control.CURSOR_VSIZE
 	else:
