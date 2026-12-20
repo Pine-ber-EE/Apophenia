@@ -122,7 +122,7 @@ offset_top = 468.12296
 offset_right = 1161.6309
 offset_bottom = 628.1229
 texture = ExtResource("13_h7q5r")
-file = "uid://bkos7tu50f0c"
+file = "uid://bdofx5lkpb18s"
 app_window = "uid://6xo4s16n8ptw"
 window_parent = NodePath("../WindowStack")
 
