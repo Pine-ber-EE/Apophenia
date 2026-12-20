@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 Comms="*uid://bfvklbdxtkpps"
+Music="*uid://6n6xsyls82ek"
 
 [display]
 
