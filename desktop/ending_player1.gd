@@ -10,6 +10,8 @@ extends Control
 
 @export var animation_player: AnimationPlayer
 
+var sent_msg = false
+
 
 func _process(_delta: float) -> void:
 	if not FinalSolve.solved:
@@ -18,9 +20,17 @@ func _process(_delta: float) -> void:
 	FinalSolve.solved = false
 	visible = true
 	play_ending()
+	
+	# Workaround to get the other player to see the ending screen
+	if not sent_msg:
+		sent_msg = true
+		if Comms.my_name != "Lysander":
+			Comms.send_message("FDGFD*&^*&^SSD")
+			Comms.send_message("Disconnected.")
 
 
 func play_ending() -> void:
+	visible = true
 	animation_player.play(first_animation)
 
 

@@ -40,6 +40,9 @@ func _on_comms_notconnected():
 	status.text = "...its...so..static...."
 
 func _on_message_recived(sender, text):
+	if text == "FDGFD*&^*&^SSD":
+		FinalSolve.solved = true
+	
 	messages.append_text("[b]" + sender + ":[/b] " + text + "\n")
 
 func set_chat_enabled(on):
