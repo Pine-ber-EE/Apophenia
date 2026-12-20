@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="11_xfu11"]
 [ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="12_3wjnj"]
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="12_ngimn"]
+[ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="13_h7q5r"]
 [ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="14_3x8tk"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
@@ -120,7 +121,7 @@ offset_left = 1001.6309
 offset_top = 468.12296
 offset_right = 1161.6309
 offset_bottom = 628.1229
-texture = ExtResource("12_3wjnj")
+texture = ExtResource("13_h7q5r")
 file = "uid://bkos7tu50f0c"
 app_window = "uid://6xo4s16n8ptw"
 window_parent = NodePath("../WindowStack")
