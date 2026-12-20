@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qr35qjhys23y"]
 
-[ext_resource type="Script" uid="uid://doilyurdb3anj" path="res://scenes/error_1.gd" id="1_oj6j8"]
+[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/window.gd" id="1_oj6j8"]
 [ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="1_yq83y"]
 [ext_resource type="Texture2D" uid="uid://dplukydvp6jao" path="res://assets/error.png" id="2_km6rh"]
 
@@ -18,9 +18,14 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -837.0
+offset_bottom = -398.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_oj6j8")
+window_size = Vector2(315, 250)
+min_window_size = Vector2(315, 250)
+resizable = false
 
 [node name="Border" type="ColorRect" parent="." unique_id=1805027504]
 z_index = 1
@@ -81,33 +86,6 @@ text = "X"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="FullScreen" type="TextureButton" parent="Bar" unique_id=1035335952]
-visible = false
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -82.0
-offset_top = 14.0
-offset_right = -57.0
-offset_bottom = 39.0
-grow_horizontal = 0
-texture_normal = SubResource("GradientTexture2D_km6rh")
-
-[node name="Label" type="Label" parent="Bar/FullScreen" unique_id=497290706]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = -1.0
-offset_bottom = -1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
-text = "[]"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Title" type="Label" parent="Bar" unique_id=1018416449]
 layout_mode = 1
 offset_left = 22.0
@@ -127,3 +105,6 @@ offset_top = 68.0
 offset_right = 281.0
 offset_bottom = 217.0
 texture = ExtResource("2_km6rh")
+
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
+[connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]

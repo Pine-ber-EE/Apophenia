@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dm7r2o3wgbbbx"]
 
 [ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="1_fd6vu"]
+[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/window.gd" id="1_lraul"]
 
 [sub_resource type="Gradient" id="Gradient_uq5g2"]
 offsets = PackedFloat32Array(1)
@@ -16,8 +17,14 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -852.0
+offset_bottom = -498.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_lraul")
+window_size = Vector2(300, 150)
+min_window_size = Vector2(300, 150)
+resizable = false
 
 [node name="Border" type="ColorRect" parent="." unique_id=983769267]
 z_index = 1
@@ -78,33 +85,6 @@ text = "X"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="FullScreen" type="TextureButton" parent="Bar" unique_id=231646600]
-visible = false
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -82.0
-offset_top = 14.0
-offset_right = -57.0
-offset_bottom = 39.0
-grow_horizontal = 0
-texture_normal = SubResource("GradientTexture2D_lraul")
-
-[node name="Label" type="Label" parent="Bar/FullScreen" unique_id=1242069023]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = -1.0
-offset_bottom = -1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
-text = "[]"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Title" type="Label" parent="Bar" unique_id=2070406570]
 layout_mode = 1
 offset_left = 22.0
@@ -126,3 +106,6 @@ offset_bottom = 109.0
 theme_override_colors/font_color = Color(1, 0.28735152, 0.26474154, 1)
 theme_override_font_sizes/font_size = 60
 text = "ERROR!!"
+
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
+[connection signal="pressed" from="Bar/Close" to="." method="_on_close_pressed"]

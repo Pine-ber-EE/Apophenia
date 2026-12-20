@@ -10,6 +10,9 @@ extends Control
 ## Minimum size of the window
 @export var min_window_size: Vector2 = Vector2(200, 200)
 
+## Whether the window can be resized by the user
+@export var resizable: bool = true
+
 # Additional bounds to prevent the window from going off the screen
 const WINDOW_BOUND = Vector2(5, 5)
 
@@ -67,6 +70,9 @@ func _on_bar_gui_input(event: InputEvent) -> void:
 
 # Handle window resizing from the edges
 func _on_border_gui_input(event: InputEvent) -> void:
+	if not resizable:
+		return
+	
 	var viewport: Rect2 = get_viewport_rect()
 	
 	# Skip full-screen
@@ -174,7 +180,7 @@ func _on_close_pressed() -> void:
 
 func _update_cursor() -> void:
 	# Update cursor to show resizing icon
-	if resizing:
+	if resizing or not resizable:
 		return
 	
 	var local_mouse_pos = get_local_mouse_position()
