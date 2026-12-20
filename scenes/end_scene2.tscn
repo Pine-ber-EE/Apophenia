@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bfhfaqe8pcpj7"]
+
+[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/window.gd" id="1_3ov44"]
+[ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="2_q2fci"]
+
+[node name="WinWindow" type="Control" unique_id=287289825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -652.0
+offset_bottom = -518.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3ov44")
+window_size = Vector2(500, 130)
+resizable = false
+
+[node name="Border" type="ColorRect" parent="." unique_id=1814526547]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=1103652001]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.98, 0.98, 0.98, 1)
+
+[node name="Bar" type="ColorRect" parent="." unique_id=922300062]
+z_index = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 50.0
+grow_horizontal = 2
+mouse_filter = 1
+color = Color(0.21176471, 0.3647059, 0.6392157, 1)
+
+[node name="Title" type="Label" parent="Bar" unique_id=1747689448]
+layout_mode = 1
+offset_left = 22.0
+offset_top = 10.0
+offset_right = 128.0
+offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("2_q2fci")
+theme_override_font_sizes/font_size = 25
+text = "The end"
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=281744877]
+z_index = 1
+layout_mode = 0
+offset_left = 19.0
+offset_top = 58.0
+offset_right = 485.0
+offset_bottom = 115.0
+theme_override_colors/font_color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+theme_override_font_sizes/font_size = 50
+text = "Thank you for playing!!"
+autowrap_mode = 2
+
+[connection signal="gui_input" from="Border" to="." method="_on_border_gui_input"]
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]
