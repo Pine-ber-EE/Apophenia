@@ -25,9 +25,20 @@ func _ready() -> void:
 
 
 # Sets up a window for focus effects and on the bar
-func setup_window(window: FakeWindow) -> void:
+func setup_window(window: FakeWindow, window_name: String) -> void:
 	window.gui_input.connect(_on_window_gui_input.bind(window))
 	
+	# Fix overlapping names
+	var counter = 1
+	var temp_name = window_name
+	while has_node(temp_name):
+		temp_name = window_name + " " + str(counter)
+		counter += 1
+	
+	window.name = temp_name
+	add_child(window)
+	
+	# Button text
 	label.text = window.name.capitalize()
 	var new_button: TextureButton = window_button.duplicate()
 	new_button.pressed.connect(_on_window_button_pressed.bind(new_button))

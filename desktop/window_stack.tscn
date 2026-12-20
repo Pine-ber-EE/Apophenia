@@ -20,7 +20,7 @@ colors = PackedColorArray(0.6508658, 0.77376294, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_35q2d"]
 gradient = SubResource("Gradient_qs0dl")
-width = 96
+width = 160
 height = 32
 
 [node name="WindowStack" type="Control" unique_id=1174621360]
@@ -96,6 +96,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_qs0dl")
+theme_override_font_sizes/font_size = 20
 text = "Window"
 horizontal_alignment = 1
 vertical_alignment = 1

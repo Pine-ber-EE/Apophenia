@@ -27,9 +27,10 @@ func _on_gui_input(event: InputEvent) -> void:
 	var window_packed: PackedScene = load(app_window)
 	var window_scene: FakeWindow = window_packed.instantiate()
 	
-	window_parent.add_child(window_scene)
 	if window_parent is WindowStack:
-		window_parent.setup_window(window_scene)
+		window_parent.setup_window(window_scene, window_scene.name)
+	else:
+		window_parent.add_child(window_scene)
 	
 	_modify_window(window_scene)
 	
