@@ -1,7 +1,7 @@
 extends FakeWindow
 
 # Correct data
-const word = ""
+const word = "reabsorbing the nation of Ailos"
 
 
 @onready var entry: TextEdit = $Content/Report/Entry

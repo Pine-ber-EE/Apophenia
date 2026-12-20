@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://6n6xsyls82ek"]
 
 [ext_resource type="AudioStream" uid="uid://c4hl0tbnlcgqo" path="res://assets/taiyaki-jam-1-up.mp3" id="1_q3wc6"]
+[ext_resource type="Script" uid="uid://ccek5s7dwosxr" path="res://globals/music.gd" id="2_3l76d"]
+[ext_resource type="AudioStream" uid="uid://scwts785ulx0" path="res://assets/sfx/mouseclick.wav" id="3_yiyia"]
 
 [node name="Music" type="AudioStreamPlayer" unique_id=1753429072]
 stream = ExtResource("1_q3wc6")
 volume_db = -3.0
 autoplay = true
+script = ExtResource("2_3l76d")
+
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=509656327]
+stream = ExtResource("3_yiyia")
+volume_db = 5.0
