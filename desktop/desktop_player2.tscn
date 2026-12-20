@@ -14,6 +14,9 @@
 [ext_resource type="PackedScene" uid="uid://3uqp8pnp08hb" path="res://scenes/bluescreen.tscn" id="12_0hiew"]
 [ext_resource type="PackedScene" uid="uid://d107bpovqhrn3" path="res://scenes/end_scene.tscn" id="13_nhpf0"]
 [ext_resource type="PackedScene" uid="uid://bfhfaqe8pcpj7" path="res://scenes/end_scene2.tscn" id="14_0hiew"]
+[ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="15_6t5p4"]
+[ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="16_m2hqe"]
+[ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="17_hdfpw"]
 
 [sub_resource type="Animation" id="Animation_y6yxn"]
 length = 0.001
@@ -767,6 +770,44 @@ grow_vertical = 0
 texture = ExtResource("7_0hjke")
 file = "res://desktop_files/a_key.txt"
 app_window = "uid://32c2y25v8uyi"
+window_parent = NodePath("../WindowStack")
+
+[node name="Image" parent="." unique_id=551836156 node_paths=PackedStringArray("window_parent") instance=ExtResource("6_dnbap")]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -184.0
+offset_top = -376.0
+offset_right = -24.0
+offset_bottom = -216.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("15_6t5p4")
+file = "uid://bdofx5lkpb18s"
+app_window = "uid://6xo4s16n8ptw"
+window_parent = NodePath("../WindowStack")
+
+[node name="ZipFile" parent="." unique_id=50768783 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("16_m2hqe")]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -184.00024
+offset_top = -376.0
+offset_right = -24.0
+offset_bottom = -216.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("17_hdfpw")
+files = [NodePath("../Image")]
+password = "0P3R4T10NTAIYAKI"
+app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")
 
 [node name="WindowStack" parent="." unique_id=1174621360 instance=ExtResource("5_21i6c")]

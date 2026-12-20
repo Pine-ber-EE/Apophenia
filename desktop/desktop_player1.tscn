@@ -9,9 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="4_0vbeh"]
 [ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="4_gr00y"]
 [ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="5_0vbeh"]
-[ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="6_5xvcm"]
-[ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="7_y6yxn"]
-[ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="9_5xvcm"]
 [ext_resource type="Script" uid="uid://dc3trbw1x4exv" path="res://desktop/ending_player1.gd" id="13_fd8a6"]
 [ext_resource type="PackedScene" uid="uid://dm7r2o3wgbbbx" path="res://scenes/error_2.tscn" id="13_y6yxn"]
 [ext_resource type="PackedScene" uid="uid://qr35qjhys23y" path="res://scenes/error_1.tscn" id="14_cyyyn"]
@@ -348,7 +345,7 @@ tracks/26/keys = {
 
 [sub_resource type="Animation" id="Animation_fd8a6"]
 resource_name = "ending_end"
-length = 5.0
+length = 6.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -524,7 +521,7 @@ tracks/14/path = NodePath("Ending/WinWindow2:visible")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
-"times": PackedFloat32Array(5),
+"times": PackedFloat32Array(6),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -536,7 +533,7 @@ tracks/15/path = NodePath("Ending/WinWindow:visible")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
-"times": PackedFloat32Array(5),
+"times": PackedFloat32Array(6),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -773,52 +770,14 @@ anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -192.0
-offset_top = -368.0
+offset_top = -224.0
 offset_right = -32.0
-offset_bottom = -208.0
+offset_bottom = -64.0
 grow_horizontal = 0
 grow_vertical = 0
 texture = ExtResource("5_0vbeh")
 file = "res://desktop_files/a.txt"
 app_window = "uid://32c2y25v8uyi"
-window_parent = NodePath("../WindowStack")
-
-[node name="Image" parent="." unique_id=1917148792 node_paths=PackedStringArray("window_parent") instance=ExtResource("4_gr00y")]
-visible = false
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -192.0
-offset_top = -200.0
-offset_right = -32.0
-offset_bottom = -40.0
-grow_horizontal = 0
-grow_vertical = 0
-texture = ExtResource("9_5xvcm")
-file = "uid://bdofx5lkpb18s"
-app_window = "uid://6xo4s16n8ptw"
-window_parent = NodePath("../WindowStack")
-
-[node name="ZipFile" parent="." unique_id=202300074 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("6_5xvcm")]
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -192.00024
-offset_top = -208.0
-offset_right = -32.0
-offset_bottom = -48.0
-grow_horizontal = 0
-grow_vertical = 0
-texture = ExtResource("7_y6yxn")
-files = [NodePath("../Image")]
-password = "0P3R4T10NTAIYAKI"
-app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")
 
 [node name="WindowStack" parent="." unique_id=1174621360 instance=ExtResource("2_uxn7d")]
