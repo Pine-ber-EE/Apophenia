@@ -97,6 +97,7 @@ text = "error"
 vertical_alignment = 1
 
 [node name="Label" type="Label" parent="." unique_id=1982305579]
+visible = false
 z_index = 1
 layout_mode = 0
 offset_left = 10.0

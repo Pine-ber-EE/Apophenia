@@ -3,9 +3,37 @@
 [ext_resource type="Texture2D" uid="uid://dbxktfs643qsc" path="res://assets/bluescreenofsad.png" id="1_yjp53"]
 [ext_resource type="Texture2D" uid="uid://jxuuuva06yv3" path="res://assets/hmm.png" id="2_yjp53"]
 
-[node name="bluescreen" type="Node2D" unique_id=2088035358]
+[node name="bluescreen" type="Control" unique_id=606624521]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="sad2" type="TextureRect" parent="." unique_id=311474659]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_yjp53")
+expand_mode = 5
+
+[node name="Label2" type="Label" parent="sad2" unique_id=1598098644]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 299.0
+offset_right = 1350.0
+offset_bottom = 455.0
+theme_override_font_sizes/font_size = 37
+text = "Your computer ran into a problem and needs to restart.
+We are collecting some valuable info, and then we will restart
+for you."
 
 [node name="sad" type="Sprite2D" parent="." unique_id=1488672373]
+visible = false
 position = Vector2(-20.409513, 7.1250153)
 scale = Vector2(0.665142, 0.72008055)
 texture = ExtResource("1_yjp53")
@@ -13,25 +41,37 @@ texture = ExtResource("1_yjp53")
 [node name="Label" type="Label" parent="sad" unique_id=1399669573]
 offset_left = -657.0
 offset_top = -22.0
-offset_right = -527.0
-offset_bottom = 26.0
+offset_right = 583.0
+offset_bottom = 134.0
 theme_override_font_sizes/font_size = 50
 text = "Your computer ran into a problem and needs to restart.
 We are collecting some valuable info, and then we will restart
 for you."
 
 [node name="qr" type="Sprite2D" parent="." unique_id=461865763]
+visible = false
 position = Vector2(-397.00003, 191)
 scale = Vector2(0.71348315, 0.71348315)
 texture = ExtResource("2_yjp53")
 
 [node name="Label" type="Label" parent="." unique_id=1083894970]
-offset_left = -309.0
-offset_top = 128.0
-offset_right = 243.0
-offset_bottom = 257.0
+layout_mode = 0
+offset_left = 263.0
+offset_top = 445.0
+offset_right = 815.0
+offset_bottom = 574.0
 theme_override_font_sizes/font_size = 28
 text = "For more info, please visit the yakiOS website
 
 
 Error code: WZDSIKSNY_RRLJHOX"
+
+[node name="qr2" type="TextureRect" parent="." unique_id=3068622]
+layout_mode = 0
+offset_left = 113.0
+offset_top = 444.0
+offset_right = 241.0
+offset_bottom = 571.0
+texture = ExtResource("2_yjp53")
+expand_mode = 3
+stretch_mode = 4
