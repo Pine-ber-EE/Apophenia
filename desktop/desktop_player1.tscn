@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="6_5xvcm"]
 [ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="7_y6yxn"]
 [ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="9_5xvcm"]
+[ext_resource type="Script" uid="uid://dc3trbw1x4exv" path="res://desktop/ending_player1.gd" id="13_fd8a6"]
 [ext_resource type="PackedScene" uid="uid://dm7r2o3wgbbbx" path="res://scenes/error_2.tscn" id="13_y6yxn"]
 [ext_resource type="PackedScene" uid="uid://qr35qjhys23y" path="res://scenes/error_1.tscn" id="14_cyyyn"]
 [ext_resource type="PackedScene" uid="uid://3uqp8pnp08hb" path="res://scenes/bluescreen.tscn" id="15_3hng3"]
@@ -597,7 +598,7 @@ tracks/4/keys = {
 
 [sub_resource type="Animation" id="Animation_5xvcm"]
 resource_name = "start_ending"
-length = 10.0
+length = 12.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -605,7 +606,7 @@ tracks/0/path = NodePath("Ending/FirstError:visible")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
+"times": PackedFloat32Array(2),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -617,7 +618,7 @@ tracks/1/path = NodePath("Ending/SecondError:visible")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(4),
+"times": PackedFloat32Array(6),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -629,7 +630,7 @@ tracks/2/path = NodePath("Ending/ThirdError:visible")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(8),
+"times": PackedFloat32Array(10),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -776,13 +777,17 @@ layout_mode = 1
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1609944782]
 libraries/ = SubResource("AnimationLibrary_y6yxn")
 
-[node name="Ending" type="Control" parent="." unique_id=363929295]
+[node name="Ending" type="Control" parent="." unique_id=363929295 node_paths=PackedStringArray("animation_player")]
+visible = false
+z_index = 10
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("13_fd8a6")
+animation_player = NodePath("../AnimationPlayer")
 
 [node name="FirstError" parent="Ending" unique_id=1560165903 instance=ExtResource("13_y6yxn")]
 visible = false
@@ -1079,3 +1084,5 @@ offset_bottom = -275.0
 visible = false
 z_index = 5
 layout_mode = 1
+
+[connection signal="animation_finished" from="AnimationPlayer" to="Ending" method="_on_animation_player_animation_finished"]

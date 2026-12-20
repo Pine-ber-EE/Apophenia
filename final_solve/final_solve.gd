@@ -1,7 +1,11 @@
+class_name FinalSolve
 extends FakeWindow
 
 # Correct data
 const word = "reabsorbing the nation of Ailos"
+
+# Whether the puzzle was solved
+static var solved = false
 
 
 @onready var entry: TextEdit = $Content/Report/Entry
@@ -25,3 +29,4 @@ func _on_enter_button_pressed() -> void:
 		fail_label.visible = false
 		
 		entry.editable = false
+		solved = true
