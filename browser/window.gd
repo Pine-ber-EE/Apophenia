@@ -23,6 +23,9 @@ var resizing_bottom_right = false
 var resizing_dir = Vector2.ZERO
 
 
+@onready var border: ColorRect = $Border
+
+
 func _gui_input(_event: InputEvent) -> void:
 	_update_cursor()
 
@@ -177,10 +180,10 @@ func _update_cursor() -> void:
 	var local_mouse_pos = get_local_mouse_position()
 	if abs(local_mouse_pos.x) <= WINDOW_BOUND.x or abs(size.x - local_mouse_pos.x) <= WINDOW_BOUND.x:
 		# Horizontal
-		mouse_default_cursor_shape = Control.CURSOR_HSIZE
-	elif abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
+		border.mouse_default_cursor_shape = Control.CURSOR_HSIZE
+	elif abs(local_mouse_pos.y) <= WINDOW_BOUND.x or abs(size.y - local_mouse_pos.y) <= WINDOW_BOUND.y:
 		# Vertical
-		mouse_default_cursor_shape = Control.CURSOR_VSIZE
+		border.mouse_default_cursor_shape = Control.CURSOR_VSIZE
 	else:
 		# Reset cursor
-		mouse_default_cursor_shape = Control.CURSOR_ARROW
+		border.mouse_default_cursor_shape = Control.CURSOR_ARROW
