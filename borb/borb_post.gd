@@ -7,5 +7,6 @@ func set_post(post):
 	%Likes.text = str(post.get("likes",0)) + " likes"
 	
 	if post.has("image"):
+		print("yeaa")
 		%Image.texture = load(post["image"])
 		%Image.visible = true
