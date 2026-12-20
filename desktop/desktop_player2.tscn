@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://jisnx2onw7fn"]
+
+[ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="1_cw7he"]
+[ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="2_ls2q5"]
+[ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="3_wx0fe"]
+[ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="4_dl3x4"]
+[ext_resource type="PackedScene" uid="uid://cxqofdhlbxakr" path="res://desktop/window_stack.tscn" id="5_21i6c"]
+[ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="6_dnbap"]
+[ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="7_0hjke"]
+
+[node name="Desktop" type="Control" unique_id=902319377]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=2136441203]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.97, 0.97, 0.97, 1)
+
+[node name="Wallpaper" type="TextureRect" parent="." unique_id=2114555132]
+self_modulate = Color(0.48177606, 0.70713127, 0.8485847, 0.59607846)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_cw7he")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Browser" parent="." unique_id=639721898 node_paths=PackedStringArray("window_parent") instance=ExtResource("2_ls2q5")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 19.0
+offset_right = 52.0
+offset_bottom = 51.0
+texture = ExtResource("3_wx0fe")
+app_window = "uid://d1ghw78ekpohw"
+window_parent = NodePath("../WindowStack")
+
+[node name="Chat" parent="." unique_id=977865950 node_paths=PackedStringArray("window_parent") instance=ExtResource("2_ls2q5")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 187.0
+offset_right = 180.0
+offset_bottom = 347.0
+texture = ExtResource("4_dl3x4")
+app_window = "uid://d2smnx3r1dktp"
+window_parent = NodePath("../WindowStack")
+
+[node name="File" parent="." unique_id=1637319160 node_paths=PackedStringArray("window_parent") instance=ExtResource("6_dnbap")]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -184.0
+offset_top = -216.00012
+offset_right = -24.0
+offset_bottom = -56.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("7_0hjke")
+file = "res://desktop_files/a_key.txt"
+app_window = "uid://32c2y25v8uyi"
+window_parent = NodePath("../WindowStack")
+
+[node name="WindowStack" parent="." unique_id=1174621360 instance=ExtResource("5_21i6c")]
+layout_mode = 1
+offset_left = 4.647217

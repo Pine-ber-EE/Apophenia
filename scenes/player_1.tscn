@@ -3,24 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://cl2kr7sou7gx4" path="res://assets/player1/player1wall.png" id="1_gneq0"]
 [ext_resource type="Texture2D" uid="uid://bs5j1hyob8531" path="res://assets/player1/player1table.png" id="1_rfmnd"]
 [ext_resource type="Texture2D" uid="uid://b6c1a710lci6c" path="res://assets/player1/player1decor.png" id="3_vod78"]
-[ext_resource type="Texture2D" uid="uid://cpat3tvofyg2a" path="res://assets/player1/player1wallpaper.png" id="5_7m5b5"]
-[ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="5_jkihx"]
-[ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="7_7m5b5"]
-[ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_cyakk"]
-[ext_resource type="PackedScene" uid="uid://rqnwp0kmgrsy" path="res://desktop/app.tscn" id="7_jkihx"]
-[ext_resource type="Texture2D" uid="uid://cx6x3gdw06y8l" path="res://assets/appIcons/icon_7.png" id="8_qgfdq"]
-[ext_resource type="Texture2D" uid="uid://bhpcadg4y2pji" path="res://assets/appIcons/icon_5.png" id="9_7m5b5"]
-[ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="11_xfu11"]
-[ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="12_3wjnj"]
-[ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="12_ngimn"]
-[ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="13_h7q5r"]
-[ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="14_3x8tk"]
+[ext_resource type="PackedScene" uid="uid://dei2f2byito8v" path="res://desktop/desktop_player1.tscn" id="4_vod78"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
 load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7m5b5"]
-size = Vector2(986.6599, 558.229)
+size = Vector2(1021.9486, 558.229)
 
 [node name="player_1" type="Node2D" unique_id=385550687]
 
@@ -45,9 +34,10 @@ scale = Vector2(1.0244867, 1.046893)
 texture = SubResource("CompressedTexture2D_f2c3w")
 
 [node name="click" type="Area2D" parent="computer" unique_id=316169443]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="computer/click" unique_id=1830272661]
-position = Vector2(-34.6453, -24.398127)
+position = Vector2(-17.000954, -24.398129)
 shape = SubResource("RectangleShape2D_7m5b5")
 
 [node name="screen" type="SubViewportContainer" parent="computer" unique_id=1807699446]
@@ -55,90 +45,17 @@ show_behind_parent = true
 offset_left = -526.9988
 offset_top = -307.45743
 offset_right = 688.4441
-offset_bottom = 377.02634
+offset_bottom = 366.87357
 scale = Vector2(0.84, 0.84)
 stretch = true
 
 [node name="SubViewport" type="SubViewport" parent="computer/screen" unique_id=1096703762]
 handle_input_locally = false
-size = Vector2i(1215, 684)
+size = Vector2i(1215, 674)
 render_target_update_mode = 4
 
-[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("5_jkihx")]
-
-[node name="Wallpaper" parent="computer/screen/SubViewport/Desktop" index="1" unique_id=2114555132]
-self_modulate = Color(0.47699243, 0.9297981, 0.9216603, 0.5294118)
-texture = ExtResource("5_7m5b5")
-
-[node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
-texture = ExtResource("7_cyakk")
-
-[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
-offset_top = 322.0
-offset_right = 180.0
-offset_bottom = 482.0
-texture = ExtResource("7_7m5b5")
-
-[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
-offset_right = -7.691162
-offset_bottom = -11.943298
-
-[node name="Solve" parent="computer/screen/SubViewport/Desktop" unique_id=1367681315 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
-layout_mode = 0
-offset_left = 204.0
-offset_top = 19.0
-offset_right = 364.0
-offset_bottom = 179.0
-texture = ExtResource("9_7m5b5")
-app_window = "uid://m00y8xncbf7q"
-window_parent = NodePath("../WindowStack")
-
-[node name="Decoder" parent="computer/screen/SubViewport/Desktop" unique_id=1686836088 node_paths=PackedStringArray("window_parent") instance=ExtResource("7_jkihx")]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 169.0
-offset_right = 180.0
-offset_bottom = 329.0
-texture = ExtResource("8_qgfdq")
-app_window = "uid://cs2rgwldjwyf6"
-window_parent = NodePath("../WindowStack")
-
-[node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1060998369 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
-layout_mode = 0
-offset_left = 1000.4689
-offset_top = 315.9044
-offset_right = 1160.4689
-offset_bottom = 475.9044
-texture = ExtResource("12_3wjnj")
-file = "res://desktop_files/a.txt"
-app_window = "uid://32c2y25v8uyi"
-window_parent = NodePath("../WindowStack")
-
-[node name="Image" parent="computer/screen/SubViewport/Desktop" unique_id=1791919920 node_paths=PackedStringArray("window_parent") instance=ExtResource("11_xfu11")]
-visible = false
-layout_mode = 0
-offset_left = 1001.6309
-offset_top = 468.12296
-offset_right = 1161.6309
-offset_bottom = 628.1229
-texture = ExtResource("13_h7q5r")
-file = "uid://bdofx5lkpb18s"
-app_window = "uid://6xo4s16n8ptw"
-window_parent = NodePath("../WindowStack")
-
-[node name="ZipFile" parent="computer/screen/SubViewport/Desktop" unique_id=865392443 node_paths=PackedStringArray("files", "window_parent") instance=ExtResource("12_ngimn")]
-layout_mode = 0
-offset_left = 994.6588
-offset_top = 464.57434
-offset_right = 1154.6589
-offset_bottom = 624.57434
-texture = ExtResource("14_3x8tk")
-files = [NodePath("../Image")]
-password = "0P3R4T10NTAIYAKI"
-app_window = "uid://c6f4mxrdeiqjj"
-window_parent = NodePath("../WindowStack")
+[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("4_vod78")]
+offset_bottom = -4.2175903
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
 zoom = Vector2(0.7, 0.7)
-
-[editable path="computer/screen/SubViewport/Desktop"]
