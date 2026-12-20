@@ -1,18 +1,25 @@
 [gd_scene format=3 uid="uid://b8umwgspjc4ca"]
 
+[ext_resource type="Script" uid="uid://balw6itybnb4" path="res://scenes/player_2.gd" id="1_hkoe6"]
 [ext_resource type="Texture2D" uid="uid://cb43lkiekuc1v" path="res://assets/player2/player2wall.png" id="1_x3sgo"]
 [ext_resource type="Texture2D" uid="uid://dbqcfpyvq0tnm" path="res://assets/player2/player2table.png" id="2_ryqyf"]
 [ext_resource type="Texture2D" uid="uid://b4h3yk3p84akp" path="res://assets/player2/player2comp.png" id="3_1hlws"]
 [ext_resource type="Texture2D" uid="uid://bjwn18el1nifv" path="res://assets/player2/player2painting.png" id="3_ne6jw"]
 [ext_resource type="Texture2D" uid="uid://chphk5abu2kuj" path="res://assets/player2/player2froggo.png" id="4_0jhxp"]
 [ext_resource type="Script" uid="uid://dve2s0gi5kghr" path="res://assets/player2/froggo.gd" id="5_1hlws"]
-[ext_resource type="PackedScene" uid="uid://jisnx2onw7fn" path="res://desktop/desktop_player2.tscn" id="5_jbo5h"]
 [ext_resource type="FontFile" uid="uid://d2p5ey3ongnyj" path="res://assets/DsDigib.ttf" id="6_1hlws"]
+[ext_resource type="Texture2D" uid="uid://bmxpa2ij0v3dp" path="res://assets/player2/player2wallpaper.png" id="6_ne6jw"]
+[ext_resource type="Texture2D" uid="uid://dfrwvvn4m2sxl" path="res://assets/appIcons/icon_1.png" id="7_b2c7a"]
+[ext_resource type="PackedScene" uid="uid://cmb72safguxlg" path="res://desktop/desktop.tscn" id="8_ne6jw"]
+[ext_resource type="Texture2D" uid="uid://mps6j4ixmggb" path="res://assets/appIcons/icon_2.png" id="9_t4bc4"]
+[ext_resource type="PackedScene" uid="uid://gv8x6ss047aw" path="res://desktop/file.tscn" id="10_jbo5h"]
+[ext_resource type="Texture2D" uid="uid://bkos7tu50f0c" path="res://assets/appIcons/icon_0.png" id="11_60kbs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3x45h"]
 size = Vector2(986.6599, 558.229)
 
 [node name="player2" type="Node2D" unique_id=591508276]
+script = ExtResource("1_hkoe6")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1518697599]
 position = Vector2(3, -18)
@@ -35,7 +42,6 @@ scale = Vector2(1.024669, 1.0246692)
 texture = ExtResource("3_1hlws")
 
 [node name="click" type="Area2D" parent="computer" unique_id=1086400616]
-visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="computer/click" unique_id=19816842]
 position = Vector2(-34.6453, -24.398127)
@@ -55,7 +61,34 @@ handle_input_locally = false
 size = Vector2i(1175, 663)
 render_target_update_mode = 4
 
-[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("5_jbo5h")]
+[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("8_ne6jw")]
+
+[node name="Wallpaper" parent="computer/screen/SubViewport/Desktop" index="1" unique_id=2114555132]
+self_modulate = Color(0.48177606, 0.70713127, 0.8485847, 0.59607846)
+texture = ExtResource("6_ne6jw")
+
+[node name="Browser" parent="computer/screen/SubViewport/Desktop" index="2" unique_id=639721898]
+texture = ExtResource("7_b2c7a")
+
+[node name="Chat" parent="computer/screen/SubViewport/Desktop" index="3" unique_id=977865950]
+offset_top = 187.0
+offset_right = 180.0
+offset_bottom = 347.0
+texture = ExtResource("9_t4bc4")
+
+[node name="WindowStack" parent="computer/screen/SubViewport/Desktop" index="4" unique_id=1174621360]
+offset_left = 4.647217
+
+[node name="File" parent="computer/screen/SubViewport/Desktop" unique_id=1062688156 node_paths=PackedStringArray("window_parent") instance=ExtResource("10_jbo5h")]
+layout_mode = 0
+offset_left = 986.3812
+offset_top = 450.3571
+offset_right = 1146.3813
+offset_bottom = 610.3572
+texture = ExtResource("11_60kbs")
+file = "res://desktop_files/a_key.txt"
+app_window = "uid://32c2y25v8uyi"
+window_parent = NodePath("../WindowStack")
 
 [node name="froggo" type="Sprite2D" parent="." unique_id=414764027]
 position = Vector2(-686, 131)
@@ -77,3 +110,7 @@ vertical_alignment = 1
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=876145658]
 zoom = Vector2(0.7, 0.7)
+
+[connection signal="input_event" from="computer/click" to="." method="_on_click_input_event"]
+
+[editable path="computer/screen/SubViewport/Desktop"]

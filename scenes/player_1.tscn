@@ -15,13 +15,12 @@
 [ext_resource type="PackedScene" uid="uid://cw0olrv8c2rw6" path="res://desktop/zip.tscn" id="12_ngimn"]
 [ext_resource type="Texture2D" uid="uid://cntm0bjkcujyc" path="res://assets/appIcons/icon_8.png" id="13_h7q5r"]
 [ext_resource type="Texture2D" uid="uid://bfk71qnqklops" path="res://assets/appIcons/icon_4.png" id="14_3x8tk"]
-[ext_resource type="PackedScene" uid="uid://dei2f2byito8v" path="res://desktop/desktop_player1.tscn" id="4_vod78"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f2c3w"]
 load_path = "res://.godot/imported/player1computer.png-41ad62ea018cb9a74db717d88a3834c1.ctex"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7m5b5"]
-size = Vector2(1021.9486, 558.229)
+size = Vector2(986.6599, 558.229)
 
 [node name="player_1" type="Node2D" unique_id=385550687]
 
@@ -46,10 +45,9 @@ scale = Vector2(1.0244867, 1.046893)
 texture = SubResource("CompressedTexture2D_f2c3w")
 
 [node name="click" type="Area2D" parent="computer" unique_id=316169443]
-visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="computer/click" unique_id=1830272661]
-position = Vector2(-17.000954, -24.398129)
+position = Vector2(-34.6453, -24.398127)
 shape = SubResource("RectangleShape2D_7m5b5")
 
 [node name="screen" type="SubViewportContainer" parent="computer" unique_id=1807699446]
@@ -57,13 +55,13 @@ show_behind_parent = true
 offset_left = -526.9988
 offset_top = -307.45743
 offset_right = 688.4441
-offset_bottom = 366.87357
+offset_bottom = 377.02634
 scale = Vector2(0.84, 0.84)
 stretch = true
 
 [node name="SubViewport" type="SubViewport" parent="computer/screen" unique_id=1096703762]
 handle_input_locally = false
-size = Vector2i(1215, 674)
+size = Vector2i(1215, 684)
 render_target_update_mode = 4
 
 [node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("5_jkihx")]
@@ -139,8 +137,8 @@ files = [NodePath("../Image")]
 password = "0P3R4T10NTAIYAKI"
 app_window = "uid://c6f4mxrdeiqjj"
 window_parent = NodePath("../WindowStack")
-[node name="Desktop" parent="computer/screen/SubViewport" unique_id=902319377 instance=ExtResource("4_vod78")]
-offset_bottom = -4.2175903
 
 [node name="cameratemp" type="Camera2D" parent="." unique_id=1384976216]
 zoom = Vector2(0.7, 0.7)
+
+[editable path="computer/screen/SubViewport/Desktop"]
