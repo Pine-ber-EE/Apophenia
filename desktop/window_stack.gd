@@ -1,6 +1,38 @@
 class_name WindowStack
 extends Control
 
+# Dictionary of windows to their buttons on the bar
+var window_to_button: Dictionary[FakeWindow, TextureButton] = {}
+
+# Reverse of the above dictionary
+var button_to_window: Dictionary[TextureButton, FakeWindow] = {}
+
+@onready var windows: HBoxContainer = $Bar/ScrollBar/Windows
+@onready var window_button: TextureButton = $Bar/ScrollBar/Windows/WindowButton
+@onready var label: Label = $Bar/ScrollBar/Windows/WindowButton/Label
+
+
+# Sets up a window for focus effects and on the bar
+func setup_window(window: FakeWindow) -> void:
+	window.gui_input.connect(_on_window_gui_input.bind(window))
+	
+	label.text = window.name.capitalize()
+	var new_button: TextureButton = window_button.duplicate()
+	new_button.pressed.connect(_on_window_button_pressed.bind(new_button))
+	
+	window_to_button[window] = new_button
+	button_to_window[new_button] = window
+	windows.add_child(new_button)
+	new_button.visible = true
+
+
+# Removes a window from the bar
+func remove_window(window: FakeWindow) -> void:
+	var button: TextureButton = window_to_button[window]
+	button_to_window.erase(button)
+	window_to_button.erase(window)
+	button.queue_free()
+
 
 # Move windows to the top on click
 func _on_window_gui_input(event: InputEvent, window: FakeWindow) -> void:
@@ -9,3 +41,9 @@ func _on_window_gui_input(event: InputEvent, window: FakeWindow) -> void:
 	
 	# Move to the last window to be drawn (top-most)
 	move_child(window, -1)
+
+
+# Show or hide a window
+func _on_window_button_pressed(button: TextureButton) -> void:
+	var window: FakeWindow = button_to_window[button]
+	window.visible = not window.visible

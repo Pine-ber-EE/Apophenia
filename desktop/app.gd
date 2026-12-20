@@ -29,9 +29,8 @@ func _on_gui_input(event: InputEvent) -> void:
 	
 	window_parent.add_child(window_scene)
 	if window_parent is WindowStack:
-		window_scene.gui_input.connect(
-			window_parent._on_window_gui_input.bind(window_scene)
-		)
+		window_parent.setup_window(window_scene)
+	
 	_modify_window(window_scene)
 	
 	click_count = 0

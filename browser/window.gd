@@ -160,6 +160,12 @@ func _on_full_screen_pressed() -> void:
 # Close this window
 func _on_close_pressed() -> void:
 	visible = false
+	
+	# Call WindowStack clean up functions
+	var parent = get_parent()
+	if parent is WindowStack:
+		parent.remove_window(self)
+	
 	queue_free()
 
 
