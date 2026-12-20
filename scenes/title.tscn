@@ -153,6 +153,14 @@ theme_override_fonts/font = ExtResource("14_81wt4")
 theme_override_font_sizes/font_size = 32
 text = "Join"
 
+[node name="copybutton" type="Button" parent="CanvasLayer/center/box/HBoxContainer" unique_id=921173320]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("14_81wt4")
+theme_override_font_sizes/font_size = 32
+text = "Copy"
+
 [node name="exitbutton" type="Button" parent="CanvasLayer/center/box/HBoxContainer" unique_id=241861242]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(160, 60)

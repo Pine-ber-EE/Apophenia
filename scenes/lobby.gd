@@ -1,4 +1,5 @@
 extends CanvasLayer
+var room_code = ""
 
 func _ready():
 	visible = false
@@ -14,6 +15,7 @@ func _ready():
 	%joinconfirm.pressed.connect(_on_join_confirm_pressed)
 	%codeinput.text_submitted.connect(func(_t): _on_join_confirm_pressed())
 	%exitbutton.pressed.connect(_on_exit_pressed)
+	%copybutton.pressed.connect(_on_copy_pressed)
 
 	Comms.room_code_ready.connect(_on_room_code_ready)
 	Comms.join_error.connect(_on_join_error)
@@ -31,6 +33,7 @@ func _on_join_button():
 	%codeinput.grab_focus()
 
 func _on_room_code_ready(code):
+	room_code = code
 	%textbox.text="Code: " + code
 
 func _on_join_confirm_pressed():
@@ -53,6 +56,7 @@ func open_popup(joining):
 	%joinconfirm.disabled = false
 	%highlight1.visible = false
 	%highlight2.visible = false
+	%copybutton.visible = not joining
 	
 func _on_exit_pressed():
 	Comms.leave()
@@ -64,3 +68,6 @@ func start_game(_id):
 		get_tree().change_scene_to_file("res://scenes/player_1.tscn")
 	else:
 		get_tree().change_scene_to_file("res://scenes/player_2.tscn")
+func _on_copy_pressed():
+	DisplayServer.clipboard_set(room_code)
+	%textbox.text = "Code: " + room_code + "\n(Copied!)"
