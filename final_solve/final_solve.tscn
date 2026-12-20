@@ -221,7 +221,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 text = "thank you... for finding this
 thanks to you and lysander, i can rest in peace now
-please tell lysander what happended to me
+please tell lysander what happened to me
 and please, stay safe"
 horizontal_alignment = 1
 autowrap_mode = 2

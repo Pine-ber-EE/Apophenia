@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://d107bpovqhrn3"]
+
+[ext_resource type="Texture2D" uid="uid://dt8sv8dlejtsr" path="res://assets/endscreen.png" id="1_nld2j"]
+[ext_resource type="Script" uid="uid://dtvy832rukur4" path="res://browser/window.gd" id="1_s7dif"]
+[ext_resource type="FontFile" uid="uid://blyof6xo2faxw" path="res://assets/PixelifySans.ttf" id="2_85q8e"]
+
+[node name="WinWindow" type="Control" unique_id=287289825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s7dif")
+resizable = false
+
+[node name="Border" type="ColorRect" parent="." unique_id=1814526547]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0.23921569, 0.06666667, 0.2509804, 1)
+
+[node name="PlaceholderBG" type="ColorRect" parent="." unique_id=1103652001]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.98, 0.98, 0.98, 1)
+
+[node name="Bar" type="ColorRect" parent="." unique_id=922300062]
+z_index = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 50.0
+grow_horizontal = 2
+mouse_filter = 1
+color = Color(0.21176471, 0.3647059, 0.6392157, 1)
+
+[node name="Title" type="Label" parent="Bar" unique_id=1747689448]
+layout_mode = 1
+offset_left = 22.0
+offset_top = 10.0
+offset_right = 128.0
+offset_bottom = 42.0
+theme_override_fonts/font = ExtResource("2_85q8e")
+theme_override_font_sizes/font_size = 25
+text = "The end"
+vertical_alignment = 1
+
+[node name="WinPicture" type="TextureRect" parent="." unique_id=956911871]
+z_index = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -38.817078
+offset_top = 50.455994
+offset_right = 38.81714
+offset_bottom = 9.543945
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_nld2j")
+expand_mode = 3
+stretch_mode = 5
+
+[connection signal="gui_input" from="Border" to="." method="_on_border_gui_input"]
+[connection signal="gui_input" from="Bar" to="." method="_on_bar_gui_input"]

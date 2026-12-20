@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://dm7r2o3wgbbbx" path="res://scenes/error_2.tscn" id="13_y6yxn"]
 [ext_resource type="PackedScene" uid="uid://qr35qjhys23y" path="res://scenes/error_1.tscn" id="14_cyyyn"]
 [ext_resource type="PackedScene" uid="uid://3uqp8pnp08hb" path="res://scenes/bluescreen.tscn" id="15_3hng3"]
+[ext_resource type="PackedScene" uid="uid://d107bpovqhrn3" path="res://scenes/end_scene.tscn" id="17_0dowi"]
+[ext_resource type="PackedScene" uid="uid://bfhfaqe8pcpj7" path="res://scenes/end_scene2.tscn" id="18_34b7h"]
 
 [sub_resource type="Animation" id="Animation_y6yxn"]
 length = 0.001
@@ -316,10 +318,34 @@ tracks/24/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("Ending/WinWindow2:visible")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("Ending/WinWindow:visible")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
 
 [sub_resource type="Animation" id="Animation_fd8a6"]
 resource_name = "ending_end"
-length = 5.0
+length = 6.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -484,6 +510,30 @@ tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
 "times": PackedFloat32Array(2.25),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Ending/WinWindow2:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(6),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Ending/WinWindow:visible")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(6),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -720,9 +770,9 @@ anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -192.0
-offset_top = -368.0
+offset_top = -224.0
 offset_right = -32.0
-offset_bottom = -208.0
+offset_bottom = -64.0
 grow_horizontal = 0
 grow_vertical = 0
 texture = ExtResource("5_0vbeh")
@@ -1043,6 +1093,16 @@ offset_bottom = -275.0
 [node name="bluescreen" parent="Ending" unique_id=2088035358 instance=ExtResource("15_3hng3")]
 visible = false
 z_index = 5
+layout_mode = 1
+
+[node name="WinWindow" parent="Ending" unique_id=287289825 instance=ExtResource("17_0dowi")]
+visible = false
+z_index = 10
+layout_mode = 1
+
+[node name="WinWindow2" parent="Ending" unique_id=1665713655 instance=ExtResource("18_34b7h")]
+visible = false
+z_index = 11
 layout_mode = 1
 
 [connection signal="animation_finished" from="AnimationPlayer" to="Ending" method="_on_animation_player_animation_finished"]
