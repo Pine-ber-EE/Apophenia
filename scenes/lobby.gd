@@ -59,6 +59,7 @@ func _on_exit_pressed():
 	visible = false
 	
 func start_game(_id):
+	Music.get_node("start").play()
 	if multiplayer.is_server():
 		get_tree().change_scene_to_file("res://scenes/player_1.tscn")
 	else:

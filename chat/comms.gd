@@ -62,6 +62,7 @@ func open_comms():
 
 @rpc("any_peer", "call_local", "reliable")
 func show_message(sender, text):
+	Music.get_node("message").play()
 	history.append([sender, text])
 	message_recived.emit(sender, text)
 	

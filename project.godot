@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 
 Comms="*uid://bfvklbdxtkpps"
 Music="*uid://6n6xsyls82ek"
+Sound="*uid://dprmw5qraflmd"
 
 [display]
 

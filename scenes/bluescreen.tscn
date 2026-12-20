@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://3uqp8pnp08hb"]
+
+[ext_resource type="Texture2D" uid="uid://dbxktfs643qsc" path="res://assets/bluescreenofsad.png" id="1_yjp53"]
+[ext_resource type="Texture2D" uid="uid://jxuuuva06yv3" path="res://assets/hmm.png" id="2_yjp53"]
+
+[node name="bluescreen" type="Node2D" unique_id=2088035358]
+
+[node name="sad" type="Sprite2D" parent="." unique_id=1488672373]
+position = Vector2(-20.409513, 7.1250153)
+scale = Vector2(0.665142, 0.72008055)
+texture = ExtResource("1_yjp53")
+
+[node name="Label" type="Label" parent="sad" unique_id=1399669573]
+offset_left = -657.0
+offset_top = -22.0
+offset_right = -527.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 50
+text = "Your computer ran into a problem and needs to restart.
+We are collecting some valuable info, and then we will restart
+for you."
+
+[node name="qr" type="Sprite2D" parent="." unique_id=461865763]
+position = Vector2(-397.00003, 191)
+scale = Vector2(0.71348315, 0.71348315)
+texture = ExtResource("2_yjp53")
+
+[node name="Label" type="Label" parent="." unique_id=1083894970]
+offset_left = -309.0
+offset_top = 128.0
+offset_right = 243.0
+offset_bottom = 257.0
+theme_override_font_sizes/font_size = 28
+text = "For more info, please visit the yakiOS website
+
+
+Error code: WZDSIKSNY_RRLJHOX"
