@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cb43lkiekuc1v" path="res://assets/player2/player2wall.png" id="1_x3sgo"]
 [ext_resource type="Texture2D" uid="uid://dbqcfpyvq0tnm" path="res://assets/player2/player2table.png" id="2_ryqyf"]
 [ext_resource type="Texture2D" uid="uid://b4h3yk3p84akp" path="res://assets/player2/player2comp.png" id="3_1hlws"]
+[ext_resource type="Texture2D" uid="uid://bvust36tt2grt" path="res://assets/player2/player1poster.png" id="3_b2c7a"]
 [ext_resource type="Texture2D" uid="uid://bjwn18el1nifv" path="res://assets/player2/player2painting.png" id="3_ne6jw"]
 [ext_resource type="Texture2D" uid="uid://chphk5abu2kuj" path="res://assets/player2/player2froggo.png" id="4_0jhxp"]
 [ext_resource type="Script" uid="uid://dve2s0gi5kghr" path="res://assets/player2/froggo.gd" id="5_1hlws"]
@@ -23,6 +24,10 @@ texture = ExtResource("1_x3sgo")
 position = Vector2(-579, -270)
 scale = Vector2(1.1267436, 1.1409667)
 texture = ExtResource("3_ne6jw")
+
+[node name="poster" type="Sprite2D" parent="." unique_id=1191081230]
+position = Vector2(618, -189)
+texture = ExtResource("3_b2c7a")
 
 [node name="table" type="Sprite2D" parent="." unique_id=2002478908]
 position = Vector2(11.999999, -38.624977)
