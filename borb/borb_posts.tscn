@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://douddkcgv1qo2"]
+
+[ext_resource type="Script" uid="uid://crgfht8l5dnhe" path="res://borb/borb_post.gd" id="1_pt8kw"]
+
+[node name="BorbPost" type="PanelContainer" unique_id=1058044588]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_pt8kw")
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=517111260]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Box" type="VBoxContainer" parent="Margin" unique_id=231532260]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="Margin/Box" unique_id=1405971556]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Margin/Box/Header" unique_id=293486342]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="Handle" type="Label" parent="Margin/Box/Header" unique_id=1405671116]
+unique_name_in_owner = true
+modulate = Color(0.74, 0.69560003, 0.6512, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+
+[node name="Text" type="Label" parent="Margin/Box" unique_id=165612759]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="Image" type="TextureRect" parent="Margin/Box" unique_id=337495444]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+expand_mode = 3
+
+[node name="Likes" type="Label" parent="Margin/Box" unique_id=553824859]
+unique_name_in_owner = true
+modulate = Color(0.79, 0.79, 0.79, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14

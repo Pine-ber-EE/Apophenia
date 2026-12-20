@@ -17,7 +17,7 @@ func update_img_file(new_filename: String = "") -> void:
 	if new_filename:
 		img_filename = new_filename
 	
-	image.texture = ImageTexture.create_from_image(Image.load_from_file(img_filename))
+	image.texture = load(img_filename)
 	
 	var uid = ResourceUID.text_to_id(img_filename)
 	var path = ResourceUID.get_id_path(uid)

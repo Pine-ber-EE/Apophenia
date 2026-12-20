@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bhqa6wvxqgvce"]
+
+[ext_resource type="PackedScene" uid="uid://d1ghw78ekpohw" path="res://browser/window.tscn" id="1_n14ga"]
+[ext_resource type="Script" uid="uid://cy5dqk4gjxgb1" path="res://borb/borb_window.gd" id="2_hl2ng"]
+
+[node name="Borb" unique_id=287289825 instance=ExtResource("1_n14ga")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 420.0
+offset_bottom = 500.0
+grow_horizontal = 1
+grow_vertical = 1
+script = ExtResource("2_hl2ng")
+window_size = Vector2(420, 500)
+
+[node name="Title" parent="Bar" parent_id_path=PackedInt32Array(922300062) index="2" unique_id=1747689448]
+text = "borb"
+
+[node name="Label" parent="." index="3" unique_id=662438070]
+visible = false
+
+[node name="Scroll" type="ScrollContainer" parent="." index="4" unique_id=978046398]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Feed" type="VBoxContainer" parent="Scroll" index="0" unique_id=867223859]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
