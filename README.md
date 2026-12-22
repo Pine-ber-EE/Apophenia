@@ -27,7 +27,9 @@ Play with a friend to discover clues and solve the mystery in this two player pu
 
 ## notes
 
-inspired by oneshot and last seen online
+inspired by oneshot, last seen online, and alone together
+
+the servers might not work for some networks :(
 
 no ai was used! :D
 
@@ -39,4 +41,4 @@ insomaniac - code
 
 pinebery - art, code
 
-all art and sound effects are by us, except for the blue screen of death sound effect, made by windows.
+all music, art, and sfx used were made by us!
